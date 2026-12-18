@@ -1,5 +1,9 @@
 # Microsoft Fabric Learning Plan (2026)
 
+<!-- repository-portfolio-navigation -->
+> [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 本仓库维护学习路径；通用数据平台实验优先在 data-lab 维护。
+<!-- /repository-portfolio-navigation -->
+
 > 一份**面向中文工程师 / 架构师 / 售前**的 Microsoft Fabric 8 周深度学习计划，
 > 包含每周材料、动手实验、与 Databricks / Snowflake / AWS / GCP 的对比，
 > 以及客户对话所需的迁移与共存方案。
