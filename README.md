@@ -4,6 +4,12 @@
 > [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 本仓库维护学习路径；通用数据平台实验优先在 data-lab 维护。
 <!-- /repository-portfolio-navigation -->
 
+## 企业 Data+AI 架构选型新路径 / Enterprise Data+AI (2026-12-20)
+
+[中文学习路径](deep-dives/enterprise-data-ai-20261220.md) · [English learning path](deep-dives/enterprise-data-ai-20261220.en.md)。
+从零售指标、库存 CDC、混合 RAG 到 SaaS 隔离；FAQ/H5/SVG/七卡主包在 Data Lab，合成预算不冒充实测。
+Follow mainstream customer metrics, ingestion, retrieval and tenant boundaries; canonical studies stay in Data Lab, and synthetic budgets are not measurements.
+
 > 一份**面向中文工程师 / 架构师 / 售前**的 Microsoft Fabric 8 周深度学习计划，
 > 包含每周材料、动手实验、与 Databricks / Snowflake / AWS / GCP 的对比，
 > 以及客户对话所需的迁移与共存方案。
