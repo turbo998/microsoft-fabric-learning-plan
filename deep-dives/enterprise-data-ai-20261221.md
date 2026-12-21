@@ -13,7 +13,7 @@
    区分数据库提交、只读 Gold、外部 API Accepted、发票与结算。
 3. **把 AI 放回证据链。** 学习客服脱敏、合同页证据与零售曝光实验，
    区分解析/模型结果、真实展示、完整原文、权限和人工批准。
-4. **最后设计共享与发布。** 学习 clean-room 输出合同和供应链 readiness，
+4. **最后设计共享与发布。** 学习 clean-room 输出合同、供应链 readiness 和应用版本切流，
    区分数据分享、受限计算、结果激活、质量观测与业务发布。
 
 完整目录持续增加独立专题，阶段数不是研究轮数；上一班学习路径保持单独归档。
@@ -34,10 +34,14 @@ Snowflake、BigQuery 与 AWS 的对应功能也需按具体路径和官方来源
 ```powershell
 node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
+node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
 ```
 
 解释晚到修订为何不能改写原 close，未知金额为何不能补零；
 再解释选页完整为何不等于全合同完整、页覆盖为何不等于语义准确。
+最后依据[零售发布合同](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-ai-release-promotion-selection-faq.md)
+解释 compile、SQL/data/权限验证与应用切流为何不同，旧环境证据为何不能复用为生产批准。
+本地 reference 只检查给定合成证据的一致性，不执行云端 gate 或授权部署。
 H5 中的固定费、单位费与规模可自行调整，但成本交点不是性能拐点。
 
 ## 方案评审作业

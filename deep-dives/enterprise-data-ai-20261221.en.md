@@ -13,7 +13,7 @@ This repository owns learning order; Data Lab is the single source for FAQs, H5,
    Distinguish commits, read-only Gold, external acceptance, invoices and settlement.
 3. **Keep AI within evidence chains.** Study transcript review, original-page evidence and retail exposures.
    Separate parser/model output, actual display, complete documents, permissions and approvals.
-4. **Govern collaboration and release.** Study clean-room output contracts and supply-chain readiness.
+4. **Govern collaboration and release.** Study clean-room outputs, supply-chain readiness and application cutover.
    Separate sharing, restricted computation, activation, observations and business publication.
 
 The canonical index grows with independent studies; learning stages are not round counts. Prior-shift material remains separately archived.
@@ -32,10 +32,14 @@ Run in a Data Lab checkout:
 ```powershell
 node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
+node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
 ```
 
 Explain why late corrections cannot rewrite an approved close and unknown amounts cannot become zero.
 Then explain why selected-page coverage is not whole-contract completeness or semantic accuracy.
+Finally, use the [retail release contract](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-ai-release-promotion-selection-faq.en.md)
+to separate compilation, SQL/data/rights validation and app cutover, and explain why stale environment evidence cannot authorize production.
+The local reference checks supplied synthetic evidence only; it executes no cloud gates or deployments.
 Adjust H5 fixed/unit/volume assumptions, but do not interpret cost crossovers as performance evidence.
 
 ## Architecture review assignment
