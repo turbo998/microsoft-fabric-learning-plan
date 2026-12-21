@@ -35,6 +35,7 @@ Snowflake、BigQuery 与 AWS 的对应功能也需按具体路径和官方来源
 node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
 node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
+node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
 ```
 
 解释晚到修订为何不能改写原 close，未知金额为何不能补零；
@@ -42,6 +43,9 @@ node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
 最后依据[零售发布合同](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-ai-release-promotion-selection-faq.md)
 解释 compile、SQL/data/权限验证与应用切流为何不同，旧环境证据为何不能复用为生产批准。
 本地 reference 只检查给定合成证据的一致性，不执行云端 gate 或授权部署。
+再用[特征可用时间合同](https://github.com/turbo998/data-lab/blob/main/docs/retail-feature-availability-online-offline-selection-faq.md)
+解释为什么迟到修订不能倒灌旧 prediction，为什么 online latest、exact-time 与 historical as-of 不是同一种 lookup。
+时间/键一致性检查不认证特征真实性、TTL、模型准确率或云上 serving。
 H5 中的固定费、单位费与规模可自行调整，但成本交点不是性能拐点。
 
 ## 方案评审作业
