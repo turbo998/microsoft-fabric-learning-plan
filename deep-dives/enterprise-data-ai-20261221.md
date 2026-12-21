@@ -36,6 +36,7 @@ node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
 node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
 node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
+node --test docs\enterprise-data-ai-20261221\genie-response-events.test.cjs
 ```
 
 解释晚到修订为何不能改写原 close，未知金额为何不能补零；
@@ -46,6 +47,9 @@ node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
 再用[特征可用时间合同](https://github.com/turbo998/data-lab/blob/main/docs/retail-feature-availability-online-offline-selection-faq.md)
 解释为什么迟到修订不能倒灌旧 prediction，为什么 online latest、exact-time 与 historical as-of 不是同一种 lookup。
 时间/键一致性检查不认证特征真实性、TTL、模型准确率或云上 serving。
+依据[流式问数恢复合同](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-agent-stream-recovery-selection-faq.md)
+解释为什么完整 snapshot 要替换、HTTP200 也可能失败、接受未知不能盲目再 POST。
+该 reference 只归约合成 JSON events，不处理网络字节、身份或实际云请求。
 H5 中的固定费、单位费与规模可自行调整，但成本交点不是性能拐点。
 
 ## 方案评审作业

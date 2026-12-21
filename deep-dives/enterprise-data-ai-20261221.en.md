@@ -34,6 +34,7 @@ node --test docs\enterprise-data-ai-20261221\close-reconciliation.test.cjs
 node --test docs\enterprise-data-ai-20261221\document-page-coverage.test.cjs
 node --test docs\enterprise-data-ai-20261221\release-promotion-gate.test.cjs
 node --test docs\enterprise-data-ai-20261221\point-in-time-features.test.cjs
+node --test docs\enterprise-data-ai-20261221\genie-response-events.test.cjs
 ```
 
 Explain why late corrections cannot rewrite an approved close and unknown amounts cannot become zero.
@@ -44,6 +45,9 @@ The local reference checks supplied synthetic evidence only; it executes no clou
 Use the [feature availability contract](https://github.com/turbo998/data-lab/blob/main/docs/retail-feature-availability-online-offline-selection-faq.en.md)
 to explain late corrections and why latest, exact-time and historical as-of lookups differ.
 Time/key consistency does not certify feature truth, TTL, model accuracy or cloud serving.
+Use [streaming recovery contracts](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-agent-stream-recovery-selection-faq.en.md)
+to explain snapshot replacement, HTTP200 failures and unsafe POST replay under unknown acceptance.
+The reference reduces synthetic JSON events, not network bytes, authentication or cloud requests.
 Adjust H5 fixed/unit/volume assumptions, but do not interpret cost crossovers as performance evidence.
 
 ## Architecture review assignment
