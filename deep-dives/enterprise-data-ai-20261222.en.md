@@ -22,7 +22,7 @@ These are learning stages, not the final research-round count. Use the package i
 Run in a Data Lab checkout:
 
 ```powershell
-node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs docs\enterprise-data-ai-20261222\source-budget.test.cjs docs\enterprise-data-ai-20261222\fx-translation.test.cjs
 ```
 
 The first exercise uses two $100 orders to distinguish the $200 baseline, $300 naive join and $100 incorrect distinct-value sum.
@@ -32,6 +32,11 @@ Values come from public synthetic inputs, not Fabric or another cloud execution.
 Advanced reading: [territory/bitemporal history](https://github.com/turbo998/data-lab/blob/main/docs/retail-territory-history-bitemporal-selection-faq.en.md)
 explains version selection; [query-result completeness](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.en.md)
 explains declared page/count evidence. These exercises implement neither native CDC/provider SDKs nor SQL/authorization verification.
+
+[ERP federation source budgets](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-federation-source-budget-selection-faq.en.md)
+adds cache sensitivity and assumed CPU headroom, not transaction-SLO prediction.
+[Financial FX policy/grain](https://github.com/turbo998/data-lab/blob/main/docs/finance-fx-rate-grain-reporting-policy-selection-faq.en.md)
+adds assigned rate keys, missing/ambiguous coverage and integer rounding, not accounting-policy or market-quote approval.
 
 ## Five customer-review questions
 

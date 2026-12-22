@@ -22,7 +22,7 @@
 在 Data Lab checkout 运行：
 
 ```powershell
-node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs docs\enterprise-data-ai-20261222\source-budget.test.cjs docs\enterprise-data-ai-20261222\fx-translation.test.cjs
 ```
 
 第一个练习用两个各 100 美元订单展示正确总额 200、错误关联 300、错误金额去重 100。
@@ -32,6 +32,11 @@ node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterpris
 进阶阅读：[门店历史与双时态](https://github.com/turbo998/data-lab/blob/main/docs/retail-territory-history-bitemporal-selection-faq.md)
 对应历史版本选择练习；[问数应用结果完整性](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.md)
 对应声明计数/分页元数据练习。它们不实现原生 CDC、provider SDK、SQL 或权限认证。
+
+[ERP 联邦源预算](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-federation-source-budget-selection-faq.md)
+对应缓存变化与假设 CPU 余量工作表，不预测事务 SLO；
+[金融 FX 政策与粒度](https://github.com/turbo998/data-lab/blob/main/docs/finance-fx-rate-grain-reporting-policy-selection-faq.md)
+对应显式 rate key、缺率/歧义与整数舍入练习，不判断会计政策或批准行情。
 
 ## 带着这五个问题做客户评审
 
