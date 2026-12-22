@@ -4,7 +4,13 @@
 > [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 本仓库维护学习路径；通用数据平台实验优先在 data-lab 维护。
 <!-- /repository-portfolio-navigation -->
 
-## 企业 Data+AI 本班路径 / Current Enterprise Data+AI (2026-12-21)
+## 企业 Data+AI 本班路径 / Current Enterprise Data+AI (2026-12-22)
+
+[中文学习路径](deep-dives/enterprise-data-ai-20261222.md) · [English learning path](deep-dives/enterprise-data-ai-20261222.en.md)。
+从零售粒度、制造 CDC 变更、投研撤权到 SaaS 原生计费；主包与两个离线练习在 Data Lab。
+Follow retail grain, manufacturing CDC changes, research revocation and SaaS billing modes; Data Lab owns the canonical studies and offline exercises.
+
+## 企业 Data+AI 学习归档 / Enterprise Data+AI Archive (2026-12-21)
 
 [中文学习路径](deep-dives/enterprise-data-ai-20261221.md) · [English learning path](deep-dives/enterprise-data-ai-20261221.en.md)。
 从业务事实、事务/分析路径到 AI 证据和发布合同；实验主包与本地引用代码在 Data Lab，阶段数不等于研究轮数。
