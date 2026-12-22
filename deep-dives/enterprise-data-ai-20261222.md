@@ -38,6 +38,16 @@ node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterpris
 [金融 FX 政策与粒度](https://github.com/turbo998/data-lab/blob/main/docs/finance-fx-rate-grain-reporting-policy-selection-faq.md)
 对应显式 rate key、缺率/歧义与整数舍入练习，不判断会计政策或批准行情。
 
+## 平台与应用选型扩展
+
+| 客户问题 | 学习入口 | 学完应能解释 |
+| --- | --- | --- |
+| 五平台如何按客户画像和退出路径选？ | [开放表与迁移期限](https://github.com/turbo998/data-lab/blob/main/docs/retail-five-platform-open-table-migration-selection-faq.md) | 可读、可写、策略/应用可移植与期限 TCO 为什么不同 |
+| 原生 Data Agent 还是受控自建？ | [财务语义与执行选型](https://github.com/turbo998/data-lab/blob/main/docs/finance-data-agent-semantic-execution-selection-selection-faq.md) | base GA/Preview 子能力、模板/VQR、import 与调用者执行边界 |
+| 选 Mirror、CDC 组件还是事件总线？ | [制造变更交付](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-cdc-replica-event-bus-selection-selection-faq.md) | source/method、当前状态/历史、领域事件与恢复/消费职责 |
+| Azure Search、pgvector、平台检索或 Milvus/Qdrant？ | [零售混合检索](https://github.com/turbo998/data-lab/blob/main/docs/retail-hybrid-retrieval-filter-budget-selection-faq.md) | 过滤/候选、模型/版本与受众相同才可比较 |
+| 多租户数据安全后还要隔离计算吗？ | [SaaS 嵌入式分析](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-analytics-workload-isolation-selection-faq.md) | RLS、workspace、capacity/warehouse/reservation 与端到端 SLO 不是同一轴 |
+
 ## 带着这五个问题做客户评审
 
 1. 指标的对象、粒度、时间、币种与版本由谁批准？

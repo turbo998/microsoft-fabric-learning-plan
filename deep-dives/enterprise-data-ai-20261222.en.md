@@ -38,6 +38,16 @@ adds cache sensitivity and assumed CPU headroom, not transaction-SLO prediction.
 [Financial FX policy/grain](https://github.com/turbo998/data-lab/blob/main/docs/finance-fx-rate-grain-reporting-policy-selection-faq.en.md)
 adds assigned rate keys, missing/ambiguous coverage and integer rounding, not accounting-policy or market-quote approval.
 
+## Platform and application selection
+
+| Customer question | Learning entry | Explain after study |
+| --- | --- | --- |
+| Which platform profile and exit path fits? | [Open tables and migration horizons](https://github.com/turbo998/data-lab/blob/main/docs/retail-five-platform-open-table-migration-selection-faq.en.md) | Read/write compatibility, policy/app portability and horizon TCO differ |
+| Native Data Agent or controlled custom? | [Financial semantics and execution](https://github.com/turbo998/data-lab/blob/main/docs/finance-data-agent-semantic-execution-selection-selection-faq.en.md) | Base GA/Preview subfeatures, templates/VQR, imports and caller execution |
+| Mirror, CDC component or event bus? | [Manufacturing change delivery](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-cdc-replica-event-bus-selection-selection-faq.en.md) | Sources/methods, current/history, domain intent and recovery/consumer duties |
+| Azure Search, pgvector, native platforms or Milvus/Qdrant? | [Retail hybrid retrieval](https://github.com/turbo998/data-lab/blob/main/docs/retail-hybrid-retrieval-filter-budget-selection-faq.en.md) | Compare matched filters/candidates/models/revisions/audiences |
+| Why compute isolation after tenant data security? | [SaaS embedded analytics](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-analytics-workload-isolation-selection-faq.en.md) | RLS/workspaces and capacity/warehouse/reservation/end-to-end SLOs differ |
+
 ## Five customer-review questions
 
 1. Who approves metric objects, grain, time, currency and revisions?
