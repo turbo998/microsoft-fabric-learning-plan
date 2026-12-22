@@ -7,7 +7,7 @@
 ## 企业 Data+AI 本班路径 / Current Enterprise Data+AI (2026-12-22)
 
 [中文学习路径](deep-dives/enterprise-data-ai-20261222.md) · [English learning path](deep-dives/enterprise-data-ai-20261222.en.md)。
-从零售粒度、制造 CDC 变更、投研撤权到 SaaS 原生计费；主包与两个离线练习在 Data Lab。
+从零售粒度、制造 CDC 变更、投研撤权到 SaaS 原生计费；主包与离线合成练习在 Data Lab。
 Follow retail grain, manufacturing CDC changes, research revocation and SaaS billing modes; Data Lab owns the canonical studies and offline exercises.
 
 ## 企业 Data+AI 学习归档 / Enterprise Data+AI Archive (2026-12-21)

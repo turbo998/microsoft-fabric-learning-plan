@@ -22,12 +22,16 @@
 在 Data Lab checkout 运行：
 
 ```powershell
-node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs
+node --test docs\enterprise-data-ai-20261222\order-grain.test.cjs docs\enterprise-data-ai-20261222\reseed-budget.test.cjs docs\enterprise-data-ai-20261222\territory-history.test.cjs docs\enterprise-data-ai-20261222\result-coverage.test.cjs
 ```
 
 第一个练习用两个各 100 美元订单展示正确总额 200、错误关联 300、错误金额去重 100。
 第二个练习明确快照期间积压、持续到达与净处理余量；没有正余量时不填虚构恢复时间。
 这些数字来自公开合成输入，不是 Fabric 或其他平台的真实执行结果。
+
+进阶阅读：[门店历史与双时态](https://github.com/turbo998/data-lab/blob/main/docs/retail-territory-history-bitemporal-selection-faq.md)
+对应历史版本选择练习；[问数应用结果完整性](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-result-completeness-selection-faq.md)
+对应声明计数/分页元数据练习。它们不实现原生 CDC、provider SDK、SQL 或权限认证。
 
 ## 带着这五个问题做客户评审
 
