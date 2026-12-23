@@ -17,6 +17,14 @@
 | DAU 相加能得到 MAU 吗？ | [原生可合并聚合](https://github.com/turbo998/data-lab/blob/main/docs/saas-active-users-merge-contract-selection-faq.md) | 精确集合、估计标量与可合并状态不同 |
 | Async job 完成是否可发布全部 AI 结果？ | [批处理准入/队列](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-multitenant-ai-batch-admission-budget-selection-faq.md) | 提交、job、逐请求、业务批准与账单口径不同 |
 
+## 延伸学习
+
+输入质量与版本：[数值展示](https://github.com/turbo998/data-lab/blob/main/docs/finance-number-presentation-selection-faq.md)、[财报发布集](https://github.com/turbo998/data-lab/blob/main/docs/financial-research-reporting-release-history-selection-faq.md)、[embedding 迁移](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-rag-embedding-space-migration-selection-faq.md)。
+
+应用与治理：[多轮问数](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-followup-selection-faq.md)、[业务写回](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-transactional-writeback-authority-selection-faq.md)、[联合分析](https://github.com/turbo998/data-lab/blob/main/docs/retail-clean-room-contract-selection-faq.md)。
+
+运营指标：[有序漏斗](https://github.com/turbo998/data-lab/blob/main/docs/saas-onboarding-funnel-order-selection-faq.md)、[累计计数](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-counter-quantity-selection-faq.md)、[租户/请求 P95](https://github.com/turbo998/data-lab/blob/main/docs/saas-tenant-latency-percentile-aggregation-selection-faq.md)、[窗口终版](https://github.com/turbo998/data-lab/blob/main/docs/retail-stream-window-finality-selection-faq.md)。后续专题看主包索引；静态网站仅镜像其批准快照，不代表源仓全部主题。
+
 ## Fabric 架构师的五平台对照任务
 
 先写客户需要的业务单位、身份/用途、地域、版本/时间、完整结果及恢复 SLO，再比较 Microsoft Fabric、Databricks、Snowflake、Google BigQuery 与 AWS 的合格路径。
@@ -30,7 +38,7 @@ Fabric 需区分 Warehouse、SQL analytics endpoint、SQL database、Eventhouse�
 在 Data Lab 中执行：
 
 ```powershell
-node --test docs\enterprise-data-ai-20261223\declared-route.test.cjs docs\enterprise-data-ai-20261223\order-replay.test.cjs docs\enterprise-data-ai-20261223\catalog-review.test.cjs docs\enterprise-data-ai-20261223\master-keys.test.cjs docs\enterprise-data-ai-20261223\bom-demand.test.cjs docs\enterprise-data-ai-20261223\business-calendar.test.cjs docs\enterprise-data-ai-20261223\active-union.test.cjs docs\enterprise-data-ai-20261223\batch-results.test.cjs
+node --test docs\enterprise-data-ai-20261223\declared-route.test.cjs docs\enterprise-data-ai-20261223\order-replay.test.cjs docs\enterprise-data-ai-20261223\catalog-review.test.cjs docs\enterprise-data-ai-20261223\master-keys.test.cjs docs\enterprise-data-ai-20261223\bom-demand.test.cjs docs\enterprise-data-ai-20261223\business-calendar.test.cjs docs\enterprise-data-ai-20261223\active-union.test.cjs docs\enterprise-data-ai-20261223\batch-results.test.cjs docs\enterprise-data-ai-20261223\onboarding-funnel.test.cjs docs\enterprise-data-ai-20261223\financial-number.test.cjs docs\enterprise-data-ai-20261223\production-counter.test.cjs
 ```
 
 切换各 H5 手写案例，说明为什么结果是待审、冲突或仅已知范围。每个模块都只核其声明合同：不运行模型、sketch、原生 DST、云路由或真实事务，也不批准 PIM、采购、计费或日结。

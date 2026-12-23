@@ -17,6 +17,14 @@ This repository curates learning; Data Lab owns FAQs, SVGs, H5 workbenches, seve
 | Can DAU sum to MAU? | [Mergeable aggregation](https://github.com/turbo998/data-lab/blob/main/docs/saas-active-users-merge-contract-selection-faq.en.md) | Exact sets, final estimates and mergeable states differ |
 | Does completed async work publish all AI results? | [Batch admission/queues](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-multitenant-ai-batch-admission-budget-selection-faq.en.md) | Submission/job/request/business/billing units differ |
 
+## Follow-on learning
+
+Input quality and versions: [number presentation](https://github.com/turbo998/data-lab/blob/main/docs/finance-number-presentation-selection-faq.en.md), [reporting releases](https://github.com/turbo998/data-lab/blob/main/docs/financial-research-reporting-release-history-selection-faq.en.md) and [embedding migration](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-rag-embedding-space-migration-selection-faq.en.md).
+
+Applications and governance: [follow-up questions](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-data-agent-followup-selection-faq.en.md), [business writeback](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-transactional-writeback-authority-selection-faq.en.md) and [joint analysis](https://github.com/turbo998/data-lab/blob/main/docs/retail-clean-room-contract-selection-faq.en.md).
+
+Operational metrics: [ordered funnels](https://github.com/turbo998/data-lab/blob/main/docs/saas-onboarding-funnel-order-selection-faq.en.md), [cumulative counters](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-counter-quantity-selection-faq.en.md), [tenant/request P95](https://github.com/turbo998/data-lab/blob/main/docs/saas-tenant-latency-percentile-aggregation-selection-faq.en.md) and [window finality](https://github.com/turbo998/data-lab/blob/main/docs/retail-stream-window-finality-selection-faq.en.md). The canonical index includes subsequent topics; static website snapshots do not mirror every source topic.
+
 ## Five-platform assignment for Fabric architects
 
 Define business units, identity/purpose, location, revisions/time, complete outcomes and recovery SLO before comparing qualified Microsoft Fabric, Databricks, Snowflake, Google BigQuery and AWS paths.
@@ -30,7 +38,7 @@ This shift independently checked December 23 Zerobus persistent streams **Beta**
 Run in Data Lab:
 
 ```powershell
-node --test docs\enterprise-data-ai-20261223\declared-route.test.cjs docs\enterprise-data-ai-20261223\order-replay.test.cjs docs\enterprise-data-ai-20261223\catalog-review.test.cjs docs\enterprise-data-ai-20261223\master-keys.test.cjs docs\enterprise-data-ai-20261223\bom-demand.test.cjs docs\enterprise-data-ai-20261223\business-calendar.test.cjs docs\enterprise-data-ai-20261223\active-union.test.cjs docs\enterprise-data-ai-20261223\batch-results.test.cjs
+node --test docs\enterprise-data-ai-20261223\declared-route.test.cjs docs\enterprise-data-ai-20261223\order-replay.test.cjs docs\enterprise-data-ai-20261223\catalog-review.test.cjs docs\enterprise-data-ai-20261223\master-keys.test.cjs docs\enterprise-data-ai-20261223\bom-demand.test.cjs docs\enterprise-data-ai-20261223\business-calendar.test.cjs docs\enterprise-data-ai-20261223\active-union.test.cjs docs\enterprise-data-ai-20261223\batch-results.test.cjs docs\enterprise-data-ai-20261223\onboarding-funnel.test.cjs docs\enterprise-data-ai-20261223\financial-number.test.cjs docs\enterprise-data-ai-20261223\production-counter.test.cjs
 ```
 
 Use the H5 hand-authored cases to explain review, conflicts and known-only scope. Modules do not execute models, sketches, native DST, cloud routing or transactions, nor approve products, purchases, billing or daily close.
