@@ -129,6 +129,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：30次独立20秒最低计费得到0.5/18 credits，未知HOLD；不能当查询次数、美元或同性能。再核warm/cache/fallback、reset、current Tier与OLTP隔离。
 
+## 13. 金融报表：历史、恢复与获准release分工
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-report-release-retention)。
+
+区分业务关账/逐源完整性与UTC历史时点；固定SQL/schema/指标/model、审批和更正链，不从history天数推定法规/复现。
+
+作业：解释Warehouse/endpoint、log/data、edition/object、snapshotmetadata与recoverypoint差异；旧版问数需确切release及当前read权限，WORM不认证整个应用。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

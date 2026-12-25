@@ -129,6 +129,14 @@ Explain Azure alerts/F pause residue,Databricks All/Gateway and Snowflake wareho
 
 Exercise: thirty independent twenty-second minima yield0.5/18 credits;unknown HOLDs. Not query counts,dollars or equal performance. Review cache/fallback,reset,current tiers and OLTP isolation.
 
+## 13. Financial reporting: history,recovery and approved releases
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-report-release-retention).
+
+Separate business close/completeness and UTC history.Fix SQL/schema/metric/model,approval/corrections;history days do not establish legal/reproduction qualification.
+
+Explain warehouse/endpoint,log/data,edition/type,snapshot metadata/recovery differences.Old questions need exact releases/current access;WORM does not certify applications.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
