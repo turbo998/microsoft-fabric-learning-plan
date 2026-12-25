@@ -19,6 +19,18 @@
 
 **客户 PoC 作业**：用同一净销售额定义，分别让门店、区域和集团有效身份提问；记录指标期间、生成查询、拒绝范围、数据水位、语言与完整 P95。禁止拿页面可交互证明原生权限生效。
 
+## 2. 制造库存 CDC：复制、业务版本与权威事务
+
+阅读 [库存 CDC 双语主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.md)，在 [专题资产](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-inventory-cdc-medallion) 运行五种离线库存声明。
+
+**架构练习**：画出 ERP/WMS→快照+CDC→铜银金→库存与预留双水位→协同看板；权威 OLTP 订单预留独立。日计划可以批，重放同一流考虑 Kappa，确需独立低延迟路径与批量对账才考虑 Lambda。
+
+**源合同练习**：说明数据库镜像与 metadata shortcut 为什么不同；指出源权限不自动传播、TTL/显式删除、DDL/reseeding 和源日志保留的差异。不要把 Kafka topic、Snowflake Stream 或 ADF checkpoint 当成同一对象。
+
+**离线验收**：库存 120−预留35−待出10−安全15=60；预留45秒旧、教学最大30秒时HOLD；预留未知时quantity=null。库存50−45−10−15=−20，不截成0。所有情形都不授予业务写权。
+
+本地复现：`node --test docs\enterprise-data-ai-20261225\inventory-review.test.cjs`（在 Data Lab）。这是声明算术测试，不是 CDC 或原生权限验收。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

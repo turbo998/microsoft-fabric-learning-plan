@@ -19,6 +19,18 @@ Open the workbench, five-platform SVG and seven cards from the [study assets](ht
 
 **Customer PoC:** ask the same net-sales questions as effective store/regional/group users. Record metric periods, generated queries, denied scope, source freshness, language and full-path P95. An interactive page does not prove native access enforcement.
 
+## 2. Manufacturing CDC: replication, business versions and authoritative transactions
+
+Read the [canonical inventory CDC FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.en.md) and use five offline declarations in the [study assets](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-inventory-cdc-medallion).
+
+**Architecture:** draw ERP/WMS→snapshot+CDC→bronze/silver/gold→inventory/reservation watermarks→planning dashboard; authoritative OLTP handles reservations separately. Batch can support daily planning; Kappa suits one replayable stream, while Lambda needs genuinely separate low-latency and authoritative batch paths.
+
+**Source contracts:** explain replication versus metadata shortcuts, source-policy propagation gaps, TTL versus explicit deletes, DDL/reseeding and log retention. Kafka topics, Snowflake Streams and ADF checkpoints are different objects.
+
+**Offline acceptance:**120−35−10−15=60;45-second reservations under a synthetic30-second policy HOLD; unknown reservations give null quantity.50−45−10−15=−20, not zero. Every result denies business-write authority.
+
+Reproduce in Data Lab: `node --test docs\enterprise-data-ai-20261225\inventory-review.test.cjs`. These test declarations/arithmetic, not CDC or native permissions.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
