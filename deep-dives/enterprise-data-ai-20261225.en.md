@@ -193,6 +193,14 @@ Separate remote/local queries, catalog reads, mirrors, caches/temp results. Resi
 
 Review OneLake modes, Horizon clients/storage/fallback, BigLake/temp regions and Athena Glue/Lambda. Test source load, current reads, regions and exit.
 
+## 21. Pharma commerce: ERP, OCR, contracts and reviewed decisions
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-commercial-document-review-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/pharma-commercial-document-review).
+
+No-PHI purpose still requires PII/audience minimization. Qualify parser/formats/versions/pages/regions/scores/errors versus ERP/contracts.
+
+Preserve protection, do not treat partial as whole;review currency/current reads. HIPAA/BAA/components aren't application certification;separate payment/legal decisions.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

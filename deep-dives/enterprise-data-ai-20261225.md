@@ -193,6 +193,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：OneLakeuser/owner/delegation，Snowflakeclient/存储保护与fallback，BigLake/tempregion，AthenaGlue/Lambda；Sourcepressure与currentread/region/退出独立核。
 
+## 21. 医药商业：ERP、OCR、合同与受审决定
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-commercial-document-review-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/pharma-commercial-document-review)。
+
+NoPHI商业scope仍要最小PII/audience。Specificparser/format/version/page/region、score/citation/error与ERP/contract不同。
+
+作业：保护不解除、partial不当全集、currency/版本/当前read核；HIPAA/BAA/组件标签不认证整个应用，付款/法务独立。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
