@@ -121,6 +121,14 @@ Explain prompt/download limitations,AWS list/aggregation/custom outputs and owne
 
 Test unapproved templates,updates,sync,revocation,exports. Matching/cohort thresholds do not prove anonymity;activation purpose/rights need review.
 
+## 12. Peak analytics: budgets,blocks,invoices and independent OLTP
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.en.md) · [SVG/H5/cards/sealed minima](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-peak-analytics-cost-controls).
+
+Explain Azure alerts/F pause residue,Databricks All/Gateway and Snowflake warehouse/AI scopes. Bytes/RPU hours are not whole invoices.
+
+Exercise: thirty independent twenty-second minima yield0.5/18 credits;unknown HOLDs. Not query counts,dollars or equal performance. Review cache/fallback,reset,current tiers and OLTP isolation.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

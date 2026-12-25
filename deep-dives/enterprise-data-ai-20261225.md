@@ -121,6 +121,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：未批准 template、源更新、agent sync、撤销与已导出结果；匹配/群组阈值不认证匿名化，activation 用途/权利另审。
 
+## 12. 大促分析：budget、block、账单与交易独立
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.md) · [SVG/H5/七卡与sealed最低计费](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-peak-analytics-cost-controls)。
+
+解释Azure告警、F暂停结算余量、Databricks All/Gateway范围、Snowflake warehouse monitor与AI/serverless差别；bytes/RPU-hour不是整张账单。
+
+作业：30次独立20秒最低计费得到0.5/18 credits，未知HOLD；不能当查询次数、美元或同性能。再核warm/cache/fallback、reset、current Tier与OLTP隔离。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
