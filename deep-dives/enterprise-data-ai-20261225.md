@@ -177,6 +177,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：闭期batch与provisionalstream、oldrows/staticjoin/targetlag/boundary/watermark、更正版本；指标/Agent不自动处罚。
 
+## 19. SaaS成本：native单位、可信映射与残差
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.md) · [SVG/H5/七卡/合成账本](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-data-ai-cost-attribution)。
+
+解释100/45/55、signed退款、unmapped/unpriced与review；tag不是身份，residual不自动等idle，不当真实invoice。
+
+作业：CU/DBU/cost/credits/bytes/RPU、add-ons/corrections/parent/txn/visibility；可信tenant映射与sharepolicy/showback/收费权分开。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

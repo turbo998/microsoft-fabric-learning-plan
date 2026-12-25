@@ -177,6 +177,14 @@ Explain80% timing/fullness but60% jointOTIF. Unknown/empty/immature/incomplete d
 
 Review closed/provisional paths,oldrows/static joins/lag/boundaries/watermarks/corrections. No automatic penalties.
 
+## 19. SaaS costs: native units,trusted mapping and residuals
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.en.md) · [SVG/H5/cards/synthetic ledger](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-data-ai-cost-attribution).
+
+Explain100/45/55,signed refunds,unmapped/unpriced review;tags aren't identity,residual isn't idle or a real invoice.
+
+Review native units,add-ons/corrections/parents/transactions/visibility. Separate trusted mappings/shared policy/showback/billing authority.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
