@@ -201,6 +201,14 @@ No-PHI purpose still requires PII/audience minimization. Qualify parser/formats/
 
 Preserve protection, do not treat partial as whole;review currency/current reads. HIPAA/BAA/components aren't application certification;separate payment/legal decisions.
 
+## 22. SaaS metrics: schemas, semantics and Agent defaults
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-semantic-schema-release-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-semantic-schema-release).
+
+Separate compatible/breaking meaning, NULL/history/backfill, metadata/data/roles/binding. OnlyVERSION$1 unversioned can use LIVE.
+
+Review old/new contracts, canonical/current-tenant/canary, defaults/aliases/caches/exports. Config snapshots don't authorize single-writer/data rollback.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

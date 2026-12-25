@@ -201,6 +201,14 @@ NoPHI商业scope仍要最小PII/audience。Specificparser/format/version/page/re
 
 作业：保护不解除、partial不当全集、currency/版本/当前read核；HIPAA/BAA/组件标签不认证整个应用，付款/法务独立。
 
+## 22. SaaS指标：schema、语义与默认Agent版本
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-semantic-schema-release-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-semantic-schema-release)。
+
+区分compatible与meaning-breaking、NULL/history/backfill、metadata/data/role/binding；仅VERSION$1时unversioned可走LIVE。
+
+作业：old/newcontract、canonicalquery/currenttenant/canary、实际default/alias与cache/exports；singlewriter/rollback不由config自动认证。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
