@@ -81,6 +81,16 @@ Synthetic exercise: old20000, new16000, migration42000,3months old overlap and18
 
 Obtain same-service performance/access/recovery evidence and seven cost categories before coexistence/migration/exit decisions. One public query rate is not platform-wide benefit.
 
+## 8. Healthcare commerce: purpose, contracts and derived paths
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/healthcare-commercial-data-governance).
+
+Limit procurement/inventory/operations/channels, not clinical decisions. Classify actual fields/linkages and minimum data; restricted sources, approved gold and output/log/cache paths differ.
+
+Explain BAA/in-scope services versus application compliance; qualify cloud/edition/feature/regions. US HIPAA is not a universal rule and badges/IDs do not approve sharing.
+
+Synthetic exercise: effective roles, denied columns, granular aggregates, prompts/logs/exports/caches and revocation. Customers approve real data; this path provides no compliance/anonymity scores.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

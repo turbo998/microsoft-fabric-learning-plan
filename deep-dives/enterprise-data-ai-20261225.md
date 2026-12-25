@@ -81,6 +81,16 @@
 
 客户 PoC 作业：补齐同服务合同的性能/权限/恢复证据和七类报价，再评估共存/迁移/退出。不从公开 query 单价推出全平台收益。
 
+## 8. 医疗商业分析：用途、合同与派生路径
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/healthcare-commercial-data-governance)。
+
+限定采购/库存/服务运营/渠道分析，不作临床判断。按实际字段/关联分类最小必要数据；受限铜银层、获准金层和输出/日志/缓存不同。
+
+解释 BAA/in-scope service 与客户应用合规的区别；按具体cloud/edition/feature/region核范围。美国 HIPAA 不是全球统一规则，产品徽章或匿名ID不批准外部分享。
+
+synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/export/cache和撤权；真实数据须客户隐私/法务批准。本路径不给合规/匿名化成绩。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
