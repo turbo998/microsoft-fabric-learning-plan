@@ -161,6 +161,14 @@ Separate DB/metadata mirrors,ODP,SaaS cursors and CDC. Define order/delivery/pay
 
 Review source-sink states,deletes/history/checkpoints/reseeds/MAR. AWS includes selected apps; no DB-only or inherited RLS assumptions. Separate write authority.
 
+## 17. Insurance Agents: semantics,current reads and coverage
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/insurance-governed-data-agents).
+
+Separate Fabric stages/Read/config Write/ontology lifecycle and Genie knowledge/trusted assets/evaluation-only benchmarks/modes.
+
+Review Cortex accept/discovery/late failures/default versions,BigQuery scope and AWS RLS. No guessed partial amounts or automatic decisions;not native benchmarks.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
