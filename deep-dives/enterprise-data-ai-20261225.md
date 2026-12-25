@@ -111,6 +111,16 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 时间练习：标签时点只能使用当时可用特征；DeltaTT、PIT、online latest/historical 不同。异常分数不是故障概率，未测模型不能填停机收益。
 
+## 11. 零售伙伴协同：sharing、计算、问数与披露
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-partner-sharing-cleanrooms)。
+
+先确定原始读取是否获准，区分 sharing 与 clean-room template/output 合同；consumer 政策、同区引用/跨区复制与结果 lifecycle 分开。
+
+解释 Genie prompt limit/禁下载为什么不限制答案信息，AWS list/aggregation/custom 为什么不同，owner/provider/runner 为什么不是同一权限。
+
+作业：未批准 template、源更新、agent sync、撤销与已导出结果；匹配/群组阈值不认证匿名化，activation 用途/权利另审。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

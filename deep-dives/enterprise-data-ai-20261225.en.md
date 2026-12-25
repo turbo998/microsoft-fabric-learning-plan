@@ -111,6 +111,16 @@ Distinguish retiring Detector items from KQL functions and recheck Lookout/Model
 
 Use only label-time-available training features;DeltaTT/PIT/online latest/historical differ. Anomaly scores are not failure probabilities and untested models cannot claim downtime gains.
 
+## 11. Retail partners: sharing,computation,questions and disclosure
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-partner-sharing-cleanrooms).
+
+Decide readable raw scope,then distinguish sharing and clean-room templates/outputs. Consumer policies,region copies and result lifecycles are separate.
+
+Explain prompt/download limitations,AWS list/aggregation/custom outputs and owner/provider/runner roles.
+
+Test unapproved templates,updates,sync,revocation,exports. Matching/cohort thresholds do not prove anonymity;activation purpose/rights need review.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
