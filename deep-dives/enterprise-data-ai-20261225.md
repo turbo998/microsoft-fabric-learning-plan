@@ -61,6 +61,16 @@
 
 验收作业：检查重复、更正、迟到、缺字段和模型不可用的案件路径，保留批准版本与真实业务回执。模型准确率未测，不填误报/漏报分母。
 
+## 6. 企业客服 Hybrid Search：准确词与权利
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/enterprise-support-hybrid-retrieval)。
+
+解释 keyword/vector/fusion 的职责，不把相似度当 confidence 或文档授权。画出权威文档→解析/ACL引用→关键词/向量索引→获准检索→适用答案；索引和缓存生命周期独立。
+
+比较 Azure AI Search、Postgres pgvector、Databricks AI Search、Qdrant、Milvus 的现有团队、权限合同与运维责任。官方图标来源与哈希在主包 assets；不以产品名称推定成熟度或行级权限。
+
+验收作业：同错误码不同版本、无权客户文档、撤权和已删 chunks；测强 filter 下的召回及整链 P95。换 embedding 要重算兼容空间，不因维度相同直接搬迁。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

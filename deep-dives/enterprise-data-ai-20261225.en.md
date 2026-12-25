@@ -61,6 +61,16 @@ Explain asynchronous Activator actions,5-minute Agent rule queries and creator d
 
 Review duplicates, corrections, late/missing fields and model outages, preserving approval versions and receipts. Accuracy is unmeasured; do not invent false-positive/negative denominators.
 
+## 6. Enterprise hybrid retrieval: exact terms and document rights
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/enterprise-support-hybrid-retrieval).
+
+Explain keyword/vector/fusion without treating similarity as confidence or authorization. Draw documents→parsing/ACL references→keyword/vector indexes→allowed retrieval→applicable answer. Index/cache lifecycles differ.
+
+Compare AI Search, pgvector, Databricks AI Search, Qdrant and Milvus by existing skills, rights and operations. Official icon hashes are in canonical assets; names do not prove maturity or row-policy propagation.
+
+Test wrong-version manuals, forbidden customer documents, revocation and deleted chunks. Measure selective-filter recall/full P95. New embeddings need compatible re-generation, not dimension-only migration.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
