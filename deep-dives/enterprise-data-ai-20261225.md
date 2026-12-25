@@ -233,6 +233,14 @@ Currenteligibility/sourcechange/derivedindex/history/hold不同；CosmosTTL与ex
 
 作业：合成过渡60000、月差4000、15月回本，12月迁移多12000；currenttenant/canonical/consumer/fence/oldhold分开，不以便宜覆盖合同门禁。
 
+## 26. 金融stream：候选、case与authority分工
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-stream-fraud-review-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-stream-fraud-review)。
+
+区分在线付款与秒/分钟复核，RT/directDelta/DT/CQ/checkpoint各核；stateonce不是外部付款/建案一次。
+
+作业：ID/time/update/late/reversal/replay/currenttenant、labels/PIT/caseReceipt；DataAgent只读，不填未测P95/FPR/recall或自动处置。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

@@ -233,6 +233,14 @@ Separate plannedmigration/remotequery/DR andregionaldata/home metadata/AI/curren
 
 Exercise:synthetic transition60000, monthlydelta4000,15-monthpayback and12-month12000 higher.Test current tenants/canonicals/consumers/fences/holds;cheap estimates cannot override contracts.
 
+## 26. Financial streams: candidates, cases and authority
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-stream-fraud-review-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-stream-fraud-review).
+
+Separate online payments andseconds/minutesreview.RT/directDelta/DT/CQ/checkpoints differ;state once isn't everyexternalbusiness writeonce.
+
+Review IDs/time/updates/late/reversal/replay/current tenants, labels/PIT/case receipts.Keep AIreadonly, no untestedP95/FPR/recall orautonomousfinancial actions.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
