@@ -169,6 +169,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：Cortexaccept/discovery/latefailure/默认version，BigQueryscope与AWSRLS；期间/denominator/partial不猜金额，独立人审。本研究非nativebenchmark。
 
+## 18. 制造OTIF：joint指标与完整cohort
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.md) · [SVG/H5/七卡/封存5订单](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-delivery-otif)。
+
+解释同5订单80%on-time/80%in-full却60%OTIF；unknown/empty/immature/incomplete不缩分母不补零，flags仅合成输入。
+
+作业：闭期batch与provisionalstream、oldrows/staticjoin/targetlag/boundary/watermark、更正版本；指标/Agent不自动处罚。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

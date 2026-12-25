@@ -169,6 +169,14 @@ Separate Fabric stages/Read/config Write/ontology lifecycle and Genie knowledge/
 
 Review Cortex accept/discovery/late failures/default versions,BigQuery scope and AWS RLS. No guessed partial amounts or automatic decisions;not native benchmarks.
 
+## 18. OTIF: joint metrics and complete cohorts
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-delivery-otif-selection-faq.en.md) · [SVG/H5/cards/sealed orders](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-delivery-otif).
+
+Explain80% timing/fullness but60% jointOTIF. Unknown/empty/immature/incomplete don't shrink cohorts or become zero;synthetic flags only.
+
+Review closed/provisional paths,oldrows/static joins/lag/boundaries/watermarks/corrections. No automatic penalties.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
