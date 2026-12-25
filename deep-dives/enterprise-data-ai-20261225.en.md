@@ -51,6 +51,16 @@ Distinguish F64 organizational reader eligibility from external app-owns-data ca
 
 Acceptance exercise: test two customer identities, changed filters, old caches and exports. Per-tenant P95 and data access are separate gates; an average does not approve release.
 
+## 5. Insurance streaming investigation: leads versus financial decisions
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/insurance-streaming-investigation).
+
+Draw event evidence→normalization→versioned leads→case documents→qualified review→authoritative claims. Distinguish quality, anomalies and fraud; do not automate denials or individual risk decisions.
+
+Explain asynchronous Activator actions,5-minute Agent rule queries and creator delegation. Explain why Dataflow/Flink exactly-once/checkpoints do not cover every external side effect.
+
+Review duplicates, corrections, late/missing fields and model outages, preserving approval versions and receipts. Accuracy is unmeasured; do not invent false-positive/negative denominators.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

@@ -51,6 +51,16 @@
 
 验收作业：同报表在两客户身份、改过滤、旧缓存和导出路径下检查资源范围；逐租户 P95 与数据授权分开，不以平均指标批准上线。
 
+## 5. 保险流式调查：线索与金融决定分开
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/insurance-streaming-investigation)。
+
+画出事件档案→规范化→版本化线索→案件证据→人审→权威赔付系统。区分数据质量、异常和欺诈事实；不设计自动拒赔或个人风险判断。
+
+说明 Activator 异步动作、Operations Agent 5 分钟规则查询与 creator 委托权；说明 Dataflow/Flink 的 exactly-once/checkpoint 为什么不覆盖所有外部副作用。
+
+验收作业：检查重复、更正、迟到、缺字段和模型不可用的案件路径，保留批准版本与真实业务回执。模型准确率未测，不填误报/漏报分母。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
