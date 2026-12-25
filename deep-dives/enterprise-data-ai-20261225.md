@@ -71,6 +71,16 @@
 
 验收作业：同错误码不同版本、无权客户文档、撤权和已删 chunks；测强 filter 下的召回及整链 P95。换 embedding 要重算兼容空间，不因维度相同直接搬迁。
 
+## 7. 五平台 TCO：合同价、真实 usage 与迁移期限
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/five-platform-tco-migration)。
+
+说清 CU/DBU/credit/slot/RPU 为什么不能当等价性能；F0/on-demand preview 为什么不是免费/硬账单 cap；effective_cost 缺失为什么不能补0。
+
+合成作业：旧月费20000、新16000、迁移42000、旧重叠3月、周期18月，得到102000过渡、25.5月简单回本和390000迁移周期成本。与不迁移360000比较，多30000，不是“年省48000”。
+
+客户 PoC 作业：补齐同服务合同的性能/权限/恢复证据和七类报价，再评估共存/迁移/退出。不从公开 query 单价推出全平台收益。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

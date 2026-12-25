@@ -71,6 +71,16 @@ Compare AI Search, pgvector, Databricks AI Search, Qdrant and Milvus by existing
 
 Test wrong-version manuals, forbidden customer documents, revocation and deleted chunks. Measure selective-filter recall/full P95. New embeddings need compatible re-generation, not dimension-only migration.
 
+## 7. Five-platform TCO: contract rates, usage and migration horizon
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/five-platform-tco-migration-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/five-platform-tco-migration).
+
+Explain incompatible CU/DBU/credit/slot/RPU units, F0/on-demand preview charges and non-hard spend limits, and why missing effective_cost is not zero.
+
+Synthetic exercise: old20000, new16000, migration42000,3months old overlap and18-month horizon give102000 transition,25.5-month payback and390000 migrated cost. Staying costs360000; the difference is30000, not an annual48000 saving.
+
+Obtain same-service performance/access/recovery evidence and seven cost categories before coexistence/migration/exit decisions. One public query rate is not platform-wide benefit.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
