@@ -137,6 +137,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：解释Warehouse/endpoint、log/data、edition/object、snapshotmetadata与recoverypoint差异；旧版问数需确切release及当前read权限，WORM不认证整个应用。
 
+## 14. 零售推荐：PIT、online与当前资格
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-recommendation-online-features)。
+
+判断batch是否足够；区分训练PIT、online latest/historicalexact、模型版本与当前SKU/库存/用途，RAG不验证资格。
+
+作业：DatabricksHA/CMK、SnowflakePostgres/regions/billing、AzureRedis迁移、AWS延迟TTL、Feast对象/版本资格。缺失不补零，推荐不自动下单。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

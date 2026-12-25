@@ -137,6 +137,14 @@ Separate business close/completeness and UTC history.Fix SQL/schema/metric/model
 
 Explain warehouse/endpoint,log/data,edition/type,snapshot metadata/recovery differences.Old questions need exact releases/current access;WORM does not certify applications.
 
+## 14. Retail recommendations: PIT,online and current eligibility
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-recommendation-online-features).
+
+Decide whether batch suffices.Separate training PIT,online latest/exact history,model versions and current stock/purpose;RAG does not validate eligibility.
+
+Review DatabricksHA/CMK,SnowflakePostgres/regions/billing,AzureRedis migration,AWSdelayedTTL,Feastobjects/version qualification.No missing-zero or automatic orders.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
