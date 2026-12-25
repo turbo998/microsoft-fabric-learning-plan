@@ -91,6 +91,16 @@
 
 synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/export/cache和撤权；真实数据须客户隐私/法务批准。本路径不给合规/匿名化成绩。
 
+## 9. 游戏/SaaS cohort：精确日、滚动与归因
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.md) · [SVG/H5/七卡与合成 summary](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/gaming-cohort-retention-attribution)。
+
+同一4人cohort：精确D7为25%，D7到D10滚动为75%。差异来自定义；重复event和cohort外用户不增加分子。固定active/identity/calendar/截止版本。
+
+离线作业：切换 immature/empty/incomplete，确认rate=null/HOLD而非0%；测试重复与冲突ID。复现：`node --test docs\enterprise-data-ai-20261225\cohort-retention.test.cjs`。
+
+解释 exact/approx标量与state区别；明确描述性留存不证明广告因果或授权触达。函数只核声明，不验证真实玩家/时区/来源。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

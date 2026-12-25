@@ -91,6 +91,16 @@ Explain BAA/in-scope services versus application compliance; qualify cloud/editi
 
 Synthetic exercise: effective roles, denied columns, granular aggregates, prompts/logs/exports/caches and revocation. Customers approve real data; this path provides no compliance/anonymity scores.
 
+## 9. Gaming/SaaS cohorts: exact days, rolling and attribution
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-cohort-retention-attribution-selection-faq.en.md) · [SVG/H5/seven cards and synthetic summary](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/gaming-cohort-retention-attribution).
+
+One4-player cohort yields25% exactD7 versus75% rollingD7–D10. Definitions explain the difference; duplicate events/outside players do not add members. Fix activity/identity/calendar/cutoff versions.
+
+Switch immature/empty/incomplete and confirmnull/HOLD, not0%. Test duplicate/conflicting IDs: `node --test docs\enterprise-data-ai-20261225\cohort-retention.test.cjs`.
+
+Explain exact/approx scalars versus states and why descriptive retention is not ad causality or activation authority. The function checks declarations, not actual players/timezones/completeness.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
