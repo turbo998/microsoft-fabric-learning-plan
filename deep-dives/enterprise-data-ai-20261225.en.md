@@ -31,6 +31,16 @@ Read the [canonical inventory CDC FAQ](https://github.com/turbo998/data-lab/blob
 
 Reproduce in Data Lab: `node --test docs\enterprise-data-ai-20261225\inventory-review.test.cjs`. These test declarations/arithmetic, not CDC or native permissions.
 
+## 3. Financial filings: structured metrics plus narrative evidence
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.en.md) · [Two-branch SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-earnings-mixed-rag).
+
+Draw metrics→gold→SQL/semantic queries and files→parsing/pages/releases→permission-aware retrieval. Before synthesis align company, period, GAAP, currency/unit and disclosure version. An original filing combined with restated metrics needs explicit explanation or HOLD.
+
+Access exercise: distinguish Search caller and delegated document user. OneLake permission preservation is preview and excludes shortcut-derived content. Cortex Search owner's rights is not caller table RLS. Citations do not authorize financial actions.
+
+Cost exercise: account for parsing, embeddings/indexes, SQL, retrieval/reranking, planning/generation and support separately. Native orchestration saves adapters without guaranteeing amounts or citations.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

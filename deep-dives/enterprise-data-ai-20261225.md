@@ -31,6 +31,16 @@
 
 本地复现：`node --test docs\enterprise-data-ai-20261225\inventory-review.test.cjs`（在 Data Lab）。这是声明算术测试，不是 CDC 或原生权限验收。
 
+## 3. 金融财报：结构化指标 + 非结构化解释
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.md) · [双分支 SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-earnings-mixed-rag)。
+
+画出指标→金层→SQL/语义查询，与文件→解析/页码/披露版本→权限检索两条路径。答案合成前对齐公司、报告期、GAAP、币种/单位和披露版本；原始财报与重述数据冲突时必须解释或 HOLD。
+
+权限练习：区分 Search caller 与 delegated 文档用户；OneLake permission preservation 仍是 preview 且排除 shortcut-derived content。Cortex Search owner's rights 也不能当 caller table RLS。检索引用不授权金融行动。
+
+成本练习：分别计入解析、embedding/index、SQL、retrieval/rerank、planning/generation 和支持；原生编排减少代码，不自动保证财报数值或引用正确。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
