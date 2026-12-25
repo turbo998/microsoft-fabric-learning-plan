@@ -101,6 +101,16 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 解释 exact/approx标量与state区别；明确描述性留存不证明广告因果或授权触达。函数只核声明，不验证真实玩家/时区/来源。
 
+## 10. 制造维护：模型时间与组件生命周期
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-maintenance-business-loop)。
+
+画出资产/时间质量→获准标签/PIT/online 特征→版本化候选→人审工单→CMMS/EAM 实际结果反馈；不连接现场控制。
+
+指出退役 Fabric Detector item 与仍可用 KQL 函数不同，Lookout/Model Monitor 新客资格须复核；不要从旧概览或链接推定现行能力。
+
+时间练习：标签时点只能使用当时可用特征；DeltaTT、PIT、online latest/historical 不同。异常分数不是故障概率，未测模型不能填停机收益。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

@@ -101,6 +101,16 @@ Switch immature/empty/incomplete and confirmnull/HOLD, not0%. Test duplicate/con
 
 Explain exact/approx scalars versus states and why descriptive retention is not ad causality or activation authority. The function checks declarations, not actual players/timezones/completeness.
 
+## 10. Manufacturing maintenance: model time and service lifecycle
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-maintenance-business-loop).
+
+Draw asset/time quality→qualified labels/PIT/online features→versioned leads→reviewed work orders→actual CMMS/EAM outcomes, without field controls.
+
+Distinguish retiring Detector items from KQL functions and recheck Lookout/Model Monitor customer eligibility. Old links/overviews do not establish current availability.
+
+Use only label-time-available training features;DeltaTT/PIT/online latest/historical differ. Anomaly scores are not failure probabilities and untested models cannot claim downtime gains.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
