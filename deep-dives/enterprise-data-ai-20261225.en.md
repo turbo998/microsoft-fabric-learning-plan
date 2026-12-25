@@ -209,6 +209,14 @@ Separate compatible/breaking meaning, NULL/history/backfill, metadata/data/roles
 
 Review old/new contracts, canonical/current-tenant/canary, defaults/aliases/caches/exports. Config snapshots don't authorize single-writer/data rollback.
 
+## 23. SaaS questions: current reads, derived memory and sharing
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-agent-memory-cache-privacy-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-agent-memory-cache-privacy).
+
+Separate native user/thread and app tenancy. Query RLS doesn't certify retained caches/logs/exports, current access/retention/deletion differ.
+
+Review platform caches/shares/summaries/retention/no-log/incognito/device scope. NIST is planning aid, not anonymity certification.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

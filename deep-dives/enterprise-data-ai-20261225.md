@@ -209,6 +209,14 @@ NoPHI商业scope仍要最小PII/audience。Specificparser/format/version/page/re
 
 作业：old/newcontract、canonicalquery/currenttenant/canary、实际default/alias与cache/exports；singlewriter/rollback不由config自动认证。
 
+## 23. SaaS问数：currentread、派生记忆与共享
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-agent-memory-cache-privacy-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-agent-memory-cache-privacy)。
+
+Nativeuser/thread与app tenant映射分开；queryRLS不认证oldcache/log/export，retention/deletion/currentaccess独立。
+
+作业：PBIImportcache、Genie分享、Cortexsummary/180/365、BQprotectedsource no-log、Quickincognito与device/ownlogs；NIST仅planningaid，不认证匿名化。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
