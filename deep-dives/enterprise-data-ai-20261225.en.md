@@ -41,6 +41,16 @@ Access exercise: distinguish Search caller and delegated document user. OneLake 
 
 Cost exercise: account for parsing, embeddings/indexes, SQL, retrieval/reranking, planning/generation and support separately. Native orchestration saves adapters without guaranteeing amounts or citations.
 
+## 4. SaaS embedding: three tenant boundaries
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-embedded-tenant-analytics).
+
+Explain routing, native data identities and compute pools; compare shared RLS/OLS models, customer models/workspaces and mixed capacity. Client tenant values are not authorization.
+
+Distinguish F64 organizational reader eligibility from external app-owns-data capacity; profiles from Entra/Fabric REST identities; external Databricks embed from Ask Genie; anonymous Quick users from unauthenticated SaaS users.
+
+Acceptance exercise: test two customer identities, changed filters, old caches and exports. Per-tenant P95 and data access are separate gates; an average does not approve release.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

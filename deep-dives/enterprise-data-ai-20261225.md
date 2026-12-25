@@ -41,6 +41,16 @@
 
 成本练习：分别计入解析、embedding/index、SQL、retrieval/rerank、planning/generation 和支持；原生编排减少代码，不自动保证财报数值或引用正确。
 
+## 4. SaaS 嵌入：三个租户边界
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-embedded-tenant-analytics-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-embedded-tenant-analytics)。
+
+说明客户路由、原生数据身份、计算池为何不同；比较共享模型 RLS/OLS、客户 workspace/model 与混合容量。不得用前端 tenant 参数作授权事实。
+
+辨析练习：F64 组织阅读资格不是外部 App owns data 的通用最低容量；profile 不是独立 Entra/Fabric REST 身份；external Databricks embed 无 Ask Genie；AWS anonymous 是 Quick 未注册而非 SaaS 未认证。
+
+验收作业：同报表在两客户身份、改过滤、旧缓存和导出路径下检查资源范围；逐租户 P95 与数据授权分开，不以平均指标批准上线。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
