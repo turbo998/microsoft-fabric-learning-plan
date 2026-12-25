@@ -241,6 +241,14 @@ Currenteligibility/sourcechange/derivedindex/history/hold不同；CosmosTTL与ex
 
 作业：ID/time/update/late/reversal/replay/currenttenant、labels/PIT/caseReceipt；DataAgent只读，不填未测P95/FPR/recall或自动处置。
 
+## 27. 零售主档：catalog、语义与authority分开
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-product-master-catalog-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-product-master-catalog)。
+
+保留ERP/MDM/sourcekeys，受审pack/unit/channel/有效期/crosswalk→gold。五平台context/catalog丰富，不等五种同质MDM，matching/AI不自动改主档。
+
+作业：normalization与同名不同pack、reusedkey/conflict/HOLD、currentrole/canonical/sourcewrites；未测precision/P95未知，不虚填准确率。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

@@ -241,6 +241,14 @@ Separate online payments andseconds/minutesreview.RT/directDelta/DT/CQ/checkpoin
 
 Review IDs/time/updates/late/reversal/replay/current tenants, labels/PIT/case receipts.Keep AIreadonly, no untestedP95/FPR/recall orautonomousfinancial actions.
 
+## 27. Retail masters: catalogs, semantics and authority
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-product-master-catalog-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-product-master-catalog).
+
+KeepERP/MDM/source keys;review packs/units/channels/validity/crosswalks beforegold.Richcatalogs are not equivalentMDM, matching/AI is not sourcewrite authority.
+
+Review normalization/same-name different-packs/reusedkeys/conflicts/HOLD, roles/canonicals/source writes.Unmeasured precision/P95 staysunknown.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
