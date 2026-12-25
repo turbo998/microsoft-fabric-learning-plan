@@ -145,6 +145,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：DatabricksHA/CMK、SnowflakePostgres/regions/billing、AzureRedis迁移、AWS延迟TTL、Feast对象/版本资格。缺失不补零，推荐不自动下单。
 
+## 15. SaaS区域恢复：副本、tenant与AI不同scope
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.md) · [SVG/H5/七卡/封存声明](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-cross-region-data-ai-recovery)。
+
+分HA/backup/regionDR/business recovery；比较OneLakePIT/home、gatedmanagedDR/policypreview、Snowflakegroups、EnterprisePlusslots与AWSbackuprestore。
+
+作业：15min合成边界与缺metadata/policy/routing/fencing的HOLD；不撤RLS求green，不用lag推RTO，不授权failover。Secondarycapacity/failback另核。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

@@ -145,6 +145,14 @@ Decide whether batch suffices.Separate training PIT,online latest/exact history,
 
 Review DatabricksHA/CMK,SnowflakePostgres/regions/billing,AzureRedis migration,AWSdelayedTTL,Feastobjects/version qualification.No missing-zero or automatic orders.
 
+## 15. SaaS recovery: replica,tenant and AI scopes differ
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.en.md) · [SVG/H5/cards/sealed declarations](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-cross-region-data-ai-recovery).
+
+Separate HA/backup/DR/business recovery.Compare OneLakePIT/home,gatedmanagedDR/policypreview,Snowflakegroups,EnterprisePlus and AWSrestore.
+
+Exercise synthetic15-minute boundary/missing policy/routing/fencing HOLDs.KeepRLS,no lag-derivedRTO or failover authority.Qualify secondarycapacity/failback.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
