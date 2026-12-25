@@ -153,6 +153,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：15min合成边界与缺metadata/policy/routing/fencing的HOLD；不撤RLS求green，不用lag推RTO，不授权failover。Secondarycapacity/failback另核。
 
+## 16. 制造ERP/CRM：source合同、对账与费用单位
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-erp-crm-ingestion)。
+
+区分DBmirror、metadata、ODP、SaaScursor与CDC；先定订单/交付/回款grain，再建铜银金和当前read scope。
+
+作业：source-sink状态、delete/history、checkpoint/reseed与MAR；AWS有selectedapps，不沿用DB-only判断。SourceRLS不假定传播，writeback另路。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

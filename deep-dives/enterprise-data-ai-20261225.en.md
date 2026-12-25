@@ -153,6 +153,14 @@ Separate HA/backup/DR/business recovery.Compare OneLakePIT/home,gatedmanagedDR/p
 
 Exercise synthetic15-minute boundary/missing policy/routing/fencing HOLDs.KeepRLS,no lag-derivedRTO or failover authority.Qualify secondarycapacity/failback.
 
+## 16. ERP/CRM: source contracts,reconciliation and fee units
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-erp-crm-ingestion).
+
+Separate DB/metadata mirrors,ODP,SaaS cursors and CDC. Define order/delivery/payment grain before medallion/current reads.
+
+Review source-sink states,deletes/history/checkpoints/reseeds/MAR. AWS includes selected apps; no DB-only or inherited RLS assumptions. Separate write authority.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
