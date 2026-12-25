@@ -225,6 +225,14 @@ Current eligibility, sourcechange, derived indexes/history/holds differ.Qualify 
 
 Review scope/keys/receipts/residual/restore reappearance.Keep protections/qualified privacy-legal review, no real requests, all-copy erasure orlegal deadlines certified.
 
+## 25. Global SaaS: regional targets, applications and exit differ
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-planned-region-migration-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-planned-region-migration).
+
+Separate plannedmigration/remotequery/DR andregionaldata/home metadata/AI/current tenants/copies.Native targets aren't automaticresidency.
+
+Exercise:synthetic transition60000, monthlydelta4000,15-monthpayback and12-month12000 higher.Test current tenants/canonicals/consumers/fences/holds;cheap estimates cannot override contracts.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides

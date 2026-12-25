@@ -225,6 +225,14 @@ Currenteligibility/sourcechange/derivedindex/history/hold不同；CosmosTTL与ex
 
 作业：scope/keys/receipts/residuals/恢复再出现；保护与privacy/legalreview独立，不把结果不见或TTL认证全清除，不执行真实请求或给法律期限。
 
+## 25. 全球SaaS：regionaltarget、应用与退出分开
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-planned-region-migration-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-planned-region-migration)。
+
+区分计划迁移/remotequery/DR；data/home metadata/AI/currenttenant/copies按原生target核，不自动改region认证驻留。
+
+作业：合成过渡60000、月差4000、15月回本，12月迁移多12000；currenttenant/canonical/consumer/fence/oldhold分开，不以便宜覆盖合同门禁。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面
