@@ -185,6 +185,14 @@ synthetic 作业：验证有效身份、受限列、细分汇总、prompt/log/ex
 
 作业：CU/DBU/cost/credits/bytes/RPU、add-ons/corrections/parent/txn/visibility；可信tenant映射与sharepolicy/showback/收费权分开。
 
+## 20. 多云零售：query、catalog、cache与副本
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-cross-cloud-federation)。
+
+分remote/localquery、catalogobjectread、mirrorcopy、filecache/tempresults；source驻留不证明无移动/egress或consumerRLS透传。
+
+作业：OneLakeuser/owner/delegation，Snowflakeclient/存储保护与fallback，BigLake/tempregion，AthenaGlue/Lambda；Sourcepressure与currentread/region/退出独立核。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

@@ -9,7 +9,7 @@ Learn to explain why a customer's existing data/team suggests one candidate, and
 Read the [English six-section FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.en.md) and [中文](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-analytics-governed-questions-selection-faq.md).
 Open the workbench, five-platform SVG and seven cards from the [study assets](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-member-analytics-governed-questions).
 
-**Draw:** POS/ecommerce/CRM→bronze/silver/gold→metric layer→read-only questions; approved features→independent online serving. Effective identity, store/column policies, metric versions, consent, audit and budgets form the control plane.
+**Draw:** POS/ecommerce/CRM → bronze/silver/gold → metric layer → read-only questions; approved features → independent online serving. Effective identity, store/column policies, metric versions, consent, audit and budgets form the control plane.
 
 **Explain:** evaluate Fabric first for Power BI/OneLake, Genie for Unity Catalog, Cortex Analyst for Snowflake, and native paths for Google/AWS. This is asset-based candidate narrowing, not a fixed brand ranking.
 
@@ -23,7 +23,7 @@ Open the workbench, five-platform SVG and seven cards from the [study assets](ht
 
 Read the [canonical inventory CDC FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-inventory-cdc-medallion-selection-faq.en.md) and use five offline declarations in the [study assets](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-inventory-cdc-medallion).
 
-**Architecture:** draw ERP/WMS→snapshot+CDC→bronze/silver/gold→inventory/reservation watermarks→planning dashboard; authoritative OLTP handles reservations separately. Batch can support daily planning; Kappa suits one replayable stream, while Lambda needs genuinely separate low-latency and authoritative batch paths.
+**Architecture:** draw ERP/WMS → snapshot+CDC → bronze/silver/gold → inventory/reservation watermarks → planning dashboard; authoritative OLTP handles reservations separately. Batch can support daily planning; Kappa suits one replayable stream, while Lambda needs genuinely separate low-latency and authoritative batch paths.
 
 **Source contracts:** explain replication versus metadata shortcuts, source-policy propagation gaps, TTL versus explicit deletes, DDL/reseeding and log retention. Kafka topics, Snowflake Streams and ADF checkpoints are different objects.
 
@@ -35,7 +35,7 @@ Reproduce in Data Lab: `node --test docs\enterprise-data-ai-20261225\inventory-r
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-earnings-mixed-rag-selection-faq.en.md) · [Two-branch SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-earnings-mixed-rag).
 
-Draw metrics→gold→SQL/semantic queries and files→parsing/pages/releases→permission-aware retrieval. Before synthesis align company, period, GAAP, currency/unit and disclosure version. An original filing combined with restated metrics needs explicit explanation or HOLD.
+Draw metrics → gold → SQL/semantic queries and files → parsing/pages/releases → permission-aware retrieval. Before synthesis align company, period, GAAP, currency/unit and disclosure version. An original filing combined with restated metrics needs explicit explanation or HOLD.
 
 Access exercise: distinguish Search caller and delegated document user. OneLake permission preservation is preview and excludes shortcut-derived content. Cortex Search owner's rights is not caller table RLS. Citations do not authorize financial actions.
 
@@ -55,7 +55,7 @@ Acceptance exercise: test two customer identities, changed filters, old caches a
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-streaming-investigation-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/insurance-streaming-investigation).
 
-Draw event evidence→normalization→versioned leads→case documents→qualified review→authoritative claims. Distinguish quality, anomalies and fraud; do not automate denials or individual risk decisions.
+Draw event evidence → normalization → versioned leads → case documents → qualified review → authoritative claims. Distinguish quality, anomalies and fraud; do not automate denials or individual risk decisions.
 
 Explain asynchronous Activator actions,5-minute Agent rule queries and creator delegation. Explain why Dataflow/Flink exactly-once/checkpoints do not cover every external side effect.
 
@@ -65,7 +65,7 @@ Review duplicates, corrections, late/missing fields and model outages, preservin
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-support-hybrid-retrieval-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/enterprise-support-hybrid-retrieval).
 
-Explain keyword/vector/fusion without treating similarity as confidence or authorization. Draw documents→parsing/ACL references→keyword/vector indexes→allowed retrieval→applicable answer. Index/cache lifecycles differ.
+Explain keyword/vector/fusion without treating similarity as confidence or authorization. Draw documents → parsing/ACL references → keyword/vector indexes → allowed retrieval → applicable answer. Index/cache lifecycles differ.
 
 Compare AI Search, pgvector, Databricks AI Search, Qdrant and Milvus by existing skills, rights and operations. Official icon hashes are in canonical assets; names do not prove maturity or row-policy propagation.
 
@@ -77,7 +77,7 @@ Test wrong-version manuals, forbidden customer documents, revocation and deleted
 
 Explain incompatible CU/DBU/credit/slot/RPU units, F0/on-demand preview charges and non-hard spend limits, and why missing effective_cost is not zero.
 
-Synthetic exercise: old20000, new16000, migration42000,3months old overlap and18-month horizon give102000 transition,25.5-month payback and390000 migrated cost. Staying costs360000; the difference is30000, not an annual48000 saving.
+Synthetic exercise: old20000, new16000, migration42000,3 months old overlap and18-month horizon give102000 transition,25.5-month payback and390000 migrated cost. Staying costs360000; the difference is30000, not an annual48000 saving.
 
 Obtain same-service performance/access/recovery evidence and seven cost categories before coexistence/migration/exit decisions. One public query rate is not platform-wide benefit.
 
@@ -105,69 +105,69 @@ Explain exact/approx scalars versus states and why descriptive retention is not 
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-business-loop-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-maintenance-business-loop).
 
-Draw asset/time quality→qualified labels/PIT/online features→versioned leads→reviewed work orders→actual CMMS/EAM outcomes, without field controls.
+Draw asset/time quality → qualified labels/PIT/online features → versioned leads → reviewed work orders → actual CMMS/EAM outcomes, without field controls.
 
 Distinguish retiring Detector items from KQL functions and recheck Lookout/Model Monitor customer eligibility. Old links/overviews do not establish current availability.
 
 Use only label-time-available training features;DeltaTT/PIT/online latest/historical differ. Anomaly scores are not failure probabilities and untested models cannot claim downtime gains.
 
-## 11. Retail partners: sharing,computation,questions and disclosure
+## 11. Retail partners: sharing, computation, questions and disclosure
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-sharing-cleanrooms-selection-faq.en.md) · [SVG/H5/seven cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-partner-sharing-cleanrooms).
 
-Decide readable raw scope,then distinguish sharing and clean-room templates/outputs. Consumer policies,region copies and result lifecycles are separate.
+Decide readable raw scope, then distinguish sharing and clean-room templates/outputs. Consumer policies, region copies and result lifecycles are separate.
 
-Explain prompt/download limitations,AWS list/aggregation/custom outputs and owner/provider/runner roles.
+Explain prompt/download limitations, AWS list/aggregation/custom outputs and owner/provider/runner roles.
 
-Test unapproved templates,updates,sync,revocation,exports. Matching/cohort thresholds do not prove anonymity;activation purpose/rights need review.
+Test unapproved templates, updates, sync, revocation, exports. Matching/cohort thresholds do not prove anonymity;activation purpose/rights need review.
 
-## 12. Peak analytics: budgets,blocks,invoices and independent OLTP
+## 12. Peak analytics: budgets, blocks, invoices and independent OLTP
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-peak-analytics-cost-controls-selection-faq.en.md) · [SVG/H5/cards/sealed minima](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-peak-analytics-cost-controls).
 
-Explain Azure alerts/F pause residue,Databricks All/Gateway and Snowflake warehouse/AI scopes. Bytes/RPU hours are not whole invoices.
+Explain Azure alerts/F pause residue, Databricks All/Gateway and Snowflake warehouse/AI scopes. Bytes/RPU hours are not whole invoices.
 
-Exercise: thirty independent twenty-second minima yield0.5/18 credits;unknown HOLDs. Not query counts,dollars or equal performance. Review cache/fallback,reset,current tiers and OLTP isolation.
+Exercise: thirty independent twenty-second minima yield0.5/18 credits;unknown HOLDs. Not query counts, dollars or equal performance. Review cache/fallback, reset, current tiers and OLTP isolation.
 
-## 13. Financial reporting: history,recovery and approved releases
+## 13. Financial reporting: history, recovery and approved releases
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-report-release-retention-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/financial-report-release-retention).
 
-Separate business close/completeness and UTC history.Fix SQL/schema/metric/model,approval/corrections;history days do not establish legal/reproduction qualification.
+Separate business close/completeness and UTC history.Fix SQL/schema/metric/model, approval/corrections;history days do not establish legal/reproduction qualification.
 
-Explain warehouse/endpoint,log/data,edition/type,snapshot metadata/recovery differences.Old questions need exact releases/current access;WORM does not certify applications.
+Explain warehouse/endpoint, log/data, edition/type, snapshot metadata/recovery differences.Old questions need exact releases/current access;WORM does not certify applications.
 
-## 14. Retail recommendations: PIT,online and current eligibility
+## 14. Retail recommendations: PIT, online and current eligibility
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-online-features-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-recommendation-online-features).
 
-Decide whether batch suffices.Separate training PIT,online latest/exact history,model versions and current stock/purpose;RAG does not validate eligibility.
+Decide whether batch suffices.Separate training PIT, online latest/exact history, model versions and current stock/purpose;RAG does not validate eligibility.
 
-Review DatabricksHA/CMK,SnowflakePostgres/regions/billing,AzureRedis migration,AWSdelayedTTL,Feastobjects/version qualification.No missing-zero or automatic orders.
+Review DatabricksHA/CMK, SnowflakePostgres/regions/billing, AzureRedis migration, AWSdelayedTTL, Feastobjects/version qualification.No missing-zero or automatic orders.
 
-## 15. SaaS recovery: replica,tenant and AI scopes differ
+## 15. SaaS recovery: replica, tenant and AI scopes differ
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-cross-region-data-ai-recovery-selection-faq.en.md) · [SVG/H5/cards/sealed declarations](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-cross-region-data-ai-recovery).
 
-Separate HA/backup/DR/business recovery.Compare OneLakePIT/home,gatedmanagedDR/policypreview,Snowflakegroups,EnterprisePlus and AWSrestore.
+Separate HA/backup/DR/business recovery.Compare OneLakePIT/home, gatedmanaged DR/policypreview, Snowflakegroups, Enterprise Plus and AWSrestore.
 
-Exercise synthetic15-minute boundary/missing policy/routing/fencing HOLDs.KeepRLS,no lag-derivedRTO or failover authority.Qualify secondarycapacity/failback.
+Exercise synthetic15-minute boundary/missing policy/routing/fencing HOLDs.KeepRLS, no lag-derivedRTO or failover authority.Qualify secondary capacity/failback.
 
-## 16. ERP/CRM: source contracts,reconciliation and fee units
+## 16. ERP/CRM: source contracts, reconciliation and fee units
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-erp-crm-ingestion-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/manufacturing-erp-crm-ingestion).
 
-Separate DB/metadata mirrors,ODP,SaaS cursors and CDC. Define order/delivery/payment grain before medallion/current reads.
+Separate DB/metadata mirrors, ODP, SaaS cursors and CDC. Define order/delivery/payment grain before medallion/current reads.
 
-Review source-sink states,deletes/history/checkpoints/reseeds/MAR. AWS includes selected apps; no DB-only or inherited RLS assumptions. Separate write authority.
+Review source-sink states, deletes/history/checkpoints/reseeds/MAR. AWS includes selected apps; no DB-only or inherited RLS assumptions. Separate write authority.
 
-## 17. Insurance Agents: semantics,current reads and coverage
+## 17. Insurance Agents: semantics, current reads and coverage
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-governed-data-agents-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/insurance-governed-data-agents).
 
 Separate Fabric stages/Read/config Write/ontology lifecycle and Genie knowledge/trusted assets/evaluation-only benchmarks/modes.
 
-Review Cortex accept/discovery/late failures/default versions,BigQuery scope and AWS RLS. No guessed partial amounts or automatic decisions;not native benchmarks.
+Review Cortex accept/discovery/late failures/default versions, BigQuery scope and AWS RLS. No guessed partial amounts or automatic decisions;not native benchmarks.
 
 ## 18. OTIF: joint metrics and complete cohorts
 
@@ -175,15 +175,23 @@ Review Cortex accept/discovery/late failures/default versions,BigQuery scope and
 
 Explain80% timing/fullness but60% jointOTIF. Unknown/empty/immature/incomplete don't shrink cohorts or become zero;synthetic flags only.
 
-Review closed/provisional paths,oldrows/static joins/lag/boundaries/watermarks/corrections. No automatic penalties.
+Review closed/provisional paths, old rows/static joins/lag/boundaries/watermarks/corrections. No automatic penalties.
 
-## 19. SaaS costs: native units,trusted mapping and residuals
+## 19. SaaS costs: native units, trusted mapping and residuals
 
 [Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-ai-cost-attribution-selection-faq.en.md) · [SVG/H5/cards/synthetic ledger](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/saas-data-ai-cost-attribution).
 
-Explain100/45/55,signed refunds,unmapped/unpriced review;tags aren't identity,residual isn't idle or a real invoice.
+Explain100/45/55, signed refunds, unmapped/unpriced review;tags aren't identity, residual isn't idle or a real invoice.
 
-Review native units,add-ons/corrections/parents/transactions/visibility. Separate trusted mappings/shared policy/showback/billing authority.
+Review native units, add-ons/corrections/parents/transactions/visibility. Separate trusted mappings/shared policy/showback/billing authority.
+
+## 20. Retail across clouds: queries, catalogs, caches and copies
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-cloud-federation-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-cross-cloud-federation).
+
+Separate remote/local queries, catalog reads, mirrors, caches/temp results. Residence isn't no movement/egress or access passthrough.
+
+Review OneLake modes, Horizon clients/storage/fallback, BigLake/temp regions and Athena Glue/Lambda. Test source load, current reads, regions and exit.
 
 ## Completion criteria
 
