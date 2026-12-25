@@ -217,6 +217,14 @@ Nativeuser/thread与app tenant映射分开；queryRLS不认证oldcache/log/expor
 
 作业：PBIImportcache、Genie分享、Cortexsummary/180/365、BQprotectedsource no-log、Quickincognito与device/ownlogs；NIST仅planningaid，不认证匿名化。
 
+## 24. 零售会员：purpose、撤权与副本生命周期
+
+[主 FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-revocation-lifecycle-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-member-revocation-lifecycle)。
+
+Currenteligibility/sourcechange/derivedindex/history/hold不同；CosmosTTL与explicitdelete、Searchone-to-many、metadata删列与physicalfiles分开。
+
+作业：scope/keys/receipts/residuals/恢复再出现；保护与privacy/legalreview独立，不把结果不见或TTL认证全清除，不执行真实请求或给法律期限。
+
 ## 学习完成条件
 
 - [ ] 不看产品宣传就能定义业务口径与数据/控制平面

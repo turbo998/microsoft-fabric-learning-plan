@@ -217,6 +217,14 @@ Separate native user/thread and app tenancy. Query RLS doesn't certify retained 
 
 Review platform caches/shares/summaries/retention/no-log/incognito/device scope. NIST is planning aid, not anonymity certification.
 
+## 24. Retail membership: purpose, revocation and copy lifecycle
+
+[Canonical FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-revocation-lifecycle-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261225/retail-member-revocation-lifecycle).
+
+Current eligibility, sourcechange, derived indexes/history/holds differ.Qualify Cosmos TTL/explicitdeletes, Search one-to-many andmetadata drops/physicalfiles.
+
+Review scope/keys/receipts/residual/restore reappearance.Keep protections/qualified privacy-legal review, no real requests, all-copy erasure orlegal deadlines certified.
+
 ## Completion criteria
 
 - [ ] Define the business contract and data/control planes without marketing slides
