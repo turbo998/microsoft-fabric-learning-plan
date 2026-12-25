@@ -4,7 +4,13 @@
 > [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 本仓库维护学习路径；通用数据平台实验优先在 data-lab 维护。
 <!-- /repository-portfolio-navigation -->
 
-## 企业 Data+AI 本班路径 / Current Enterprise Data+AI (2026-12-23)
+## 企业 Data+AI 本班路径 / Current Enterprise Data+AI (2026-12-25)
+
+[中文学习路径](deep-dives/enterprise-data-ai-20261225.md) · [English learning path](deep-dives/enterprise-data-ai-20261225.en.md)。
+从零售会员指标与门店权限开始，区分原生问数、Ontology 预览和在线推荐；主 FAQ/H5/SVG/七卡在 Data Lab。
+Start with member metrics and store access; distinguish native questions, ontology preview and online serving. Data Lab owns the canonical assets.
+
+## 企业 Data+AI 学习归档 / Enterprise Data+AI Archive (2026-12-23)
 
 [中文学习路径](deep-dives/enterprise-data-ai-20261223.md) · [English learning path](deep-dives/enterprise-data-ai-20261223.en.md)。
 从驻留/订单补数到目录、主数据、BOM、营业日、活跃用户与 AI 批处理，先明确业务合同再比较五平台。
