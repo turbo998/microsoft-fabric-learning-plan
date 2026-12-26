@@ -52,6 +52,14 @@
 
 作业：合成5%/6%、+1pp/+20% descriptive-only，unknown/不完整/未成熟HOLD、zero baseline相对未知；不报p值/CI/赢家或触达。
 
+## 7. 医药渠道：商业purpose/合同与authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-channel-rebate-contracts-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/pharma-channel-rebate-contracts)
+
+区分合同引用、净销量、候选计提、批准应付与结算。真实字段分类、currentread与cloud/featurecoverage分别核，不把商业标签或BAA认证全应用。
+
+作业：合同version、pack/unit/currency/return、currentrole/保护/expiry/retention，法务财务人审与ERPauthority独立；无PHI/临床或真实付款。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

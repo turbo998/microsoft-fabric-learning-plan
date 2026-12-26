@@ -52,6 +52,14 @@ Fix assignment/units/windows/conversions. Rollout, semantic metrics, approximati
 
 Exercise:5%/6%,+1point/+20% descriptive-only;unknown/incomplete/immature HOLD,zero baseline relative unknown. No p-values/CI/winner/activation.
 
+## 7. Pharma channels: purpose, contracts and authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-channel-rebate-contracts-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/pharma-channel-rebate-contracts)
+
+Separate citations/net sales/candidates/payables/settlements. Fields/current reads/cloud features need individual scope; commercial labels and BAA are not application certificates.
+
+Review versions/units/currency/returns/roles/protection/retention. Finance/legal/ERP authority separate,no PHI/clinical/payment actions.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
