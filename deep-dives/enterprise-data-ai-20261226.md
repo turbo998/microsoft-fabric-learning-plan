@@ -168,6 +168,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：设计 non-sensitive 商业数据的 purpose/字段/机构/期间、gold SQL 与合同 RAG；解释 PHI join重新分类、BAA/profile/edition/feature/region、metadata/log/derived 与客户控制。不得用badge认证应用或处理患者数据。
 
+## 24. 风险线索不等资金处置 authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/banking-risk-streams-and-review-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/banking-risk-streams-and-review)
+
+练习：设计PIT/online/NULL/age/version、trustedcase/currentrights与policy/RAG出处；解释EOS/日志、timeout/fallback与legacyavailability。未验证模型/风险/收益，不运行金融动作。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

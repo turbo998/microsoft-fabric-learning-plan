@@ -168,6 +168,12 @@ Define catalogs/versions, schemas/drops, reader-writer/FGA/client and upgrade ma
 
 Define non-sensitive purposes, fields, institutions, periods, SQL and contract RAG. Explain renewed patient-join review, contracts/features/regions, metadata/derivatives and customer controls. No badge certifies an application; no patient data is processed.
 
+## 24. Risk signals are not financial authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/banking-risk-streams-and-review-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/banking-risk-streams-and-review)
+
+Define PIT/latest/NULL/age/versions, trusted cases/current rights and policy evidence. Explain EOS/logs, timeouts/fallback and legacy availability. No models, losses/returns or financial actions were evaluated.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
