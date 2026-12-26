@@ -120,6 +120,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：固定会员订单的 keys/tenant/delete/TTL/schema/初始覆盖，再比较 managed 当前副本、可重放事件和 SaaS/ADF 编排。解释源日志保留、幂等、DDL/精度NULL、目标权限与完整报价；EOS/connector green 不代表业务一次或当前事实，不跑生产 CDC。
 
+## 16. current reader 与 derived 数据分别验收
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-engine-data-permissions-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-cross-engine-data-permissions)
+
+练习：合成 a/b + b/c 的 union，不是 intersection 或重复计数；unknown/incomplete HOLD。解释 engine Member 不等 reader Member、source政策不自动保护index、refresh/EXCEPT与role/context差异；逐入口负测，未运行真实权限系统。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

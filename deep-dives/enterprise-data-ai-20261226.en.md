@@ -120,6 +120,12 @@ Define periods/status/currency/grain and canonical SQL/DAX. Explain IQ bindings/
 
 Define keys/tenants/deletes/TTL/schema/initial coverage; compare managed replicas, replayable events and connector/ADF orchestration. Explain log retention, idempotence, DDL/NULL, rights and full quotes. EOS/green is not business-once or current truth; no production CDC runs.
 
+## 16. Current readers and derivatives need separate acceptance
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-cross-engine-data-permissions-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-cross-engine-data-permissions)
+
+Exercise a/b plus b/c as a union, not intersection or duplicate counts; unknown/incomplete HOLD. Explain trusted engine versus reader, index policy boundaries and refresh/EXCEPT/context. Entry-specific negative tests remain necessary; no native access systems executed.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
