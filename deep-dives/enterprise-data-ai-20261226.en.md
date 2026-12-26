@@ -100,6 +100,14 @@ Embedding models/data subjects/licenses/AI differ. Trusted servers scope users,n
 
 Review RLS/tokens/publisher/SP/service/viewers,attributes/editions/meters,expiry/caches/exports.No real URL/tokenminting.
 
+## 13. Batch documents: expected IDs and evidence
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-document-batch-and-questions-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-document-batch-and-questions)
+
+Global/DataZone,Async,SQL row errors and nativepayloads differ.Job percentages are notmodelquality;batch/online contracts separate.
+
+Exercise:synthetic IDs/errors/missing/HOLD,complete butpublish=false.Schema/citations/rights/rerun/publication require independentreview,no modelruns.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

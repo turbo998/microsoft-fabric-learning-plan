@@ -100,6 +100,14 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 作业：PBI脚注/RLSidentity、publisher/SP、SIS service/viewer、Looker属性/edition与QuickSightmeter、expiry/cache/export负测；不mint真实URL/token。
 
+## 13. 批量资料：expectedID与逐文档证据
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-document-batch-and-questions-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-document-batch-and-questions)
+
+区分Global/DataZone、AI Async、SQLrowerrors、Google/AWSnativepayload；job百分比不是modelquality，batch与online问数不同。
+
+作业：合成5IDs/4results/error/missing/HOLD、complete但仍publish=false；schema/citations/currentrights与重跑/发布authority独立，不跑模型。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
