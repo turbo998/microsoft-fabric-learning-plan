@@ -156,6 +156,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：定义最小产品/单位/as_of/owner，解释 tenant scope、provider/consumerpolicy、pointer/target、direct/SSAcopy、exports/cache/retention。共享读不代ATP/采购权，报价不全不能排名。
 
+## 22. 开放格式不等全平台可搬
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-open-table-interoperability-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-open-table-interoperability)
+
+练习：设计 catalog/currentversion、schema/drop、readerwriter/FGA/client 与升级兼容矩阵；解释 lastsuccess、metadata lag、V3单向升级与完整BI/AI/jobs/DR/许可迁移。未跑表或format升级，不展开存储引擎源码。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

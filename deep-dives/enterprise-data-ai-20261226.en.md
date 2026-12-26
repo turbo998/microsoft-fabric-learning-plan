@@ -156,6 +156,12 @@ Define identity/day/late/final, Lambda replacement or Kappa replay. Explain wate
 
 Define a minimized product, units, as-of and owners. Explain tenant scopes, provider/consumer policy, pointers/targets, direct/SSA copies and derivative retention. Read access is not procurement authority; incomplete quotes cannot rank platforms.
 
+## 22. Open formats are not complete platform portability
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-open-table-interoperability-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-open-table-interoperability)
+
+Define catalogs/versions, schemas/drops, reader-writer/FGA/client and upgrade matrices. Explain old metadata, lag, one-way V3 and BI/AI/jobs/DR/license migration. No native upgrades or engine-source study.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
