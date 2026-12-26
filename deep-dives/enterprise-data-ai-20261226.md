@@ -126,6 +126,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：合成 a/b + b/c 的 union，不是 intersection 或重复计数；unknown/incomplete HOLD。解释 engine Member 不等 reader Member、source政策不自动保护index、refresh/EXCEPT与role/context差异；逐入口负测，未运行真实权限系统。
 
+## 17. PIT、latest、exact 与业务资格分开
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-online-feature-store-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-online-feature-store)
+
+练习：设计标签/event/available time、NULL/更正和版本合同，解释 materialization interval、CDF/publish、online refresh/target lag、TTL 与当前 catalog/consent。列出特征/模型/P95/lift 的独立验证，不跑模型或使用真实画像。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

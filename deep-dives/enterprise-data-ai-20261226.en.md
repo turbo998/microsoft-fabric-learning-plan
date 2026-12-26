@@ -126,6 +126,12 @@ Define keys/tenants/deletes/TTL/schema/initial coverage; compare managed replica
 
 Exercise a/b plus b/c as a union, not intersection or duplicate counts; unknown/incomplete HOLD. Explain trusted engine versus reader, index policy boundaries and refresh/EXCEPT/context. Entry-specific negative tests remain necessary; no native access systems executed.
 
+## 17. Separate PIT, latest, exact and business eligibility
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-online-feature-store-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-online-feature-store)
+
+Define label/event/availability times, NULL/corrections and versions. Explain intervals, CDF/publish, refresh/target lag, TTL and current catalog/consent. Qualify features/models/P95/lift independently; no profiles or model runs.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
