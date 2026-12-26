@@ -84,6 +84,14 @@ Flows/balances/milestones differ;periodic balances are not cross-date additive. 
 
 Review partial/missing keys,late/replay,DT/MV dependencies,caches/roles/HOLD. No AI ERP/equipment actions.
 
+## 11. Product hybrid retrieval: reads and saleability
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-product-hybrid-retrieval-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-product-hybrid-retrieval)
+
+Compare cloud and PG/independent stores with filters/identity/embeddings/current commerce. Partitions/scores are not application certificates.
+
+Review same-scope exact/ANN/hybrid, selective filters/packs/versions/lookups/caches.Rebuild incompatible spaces,current authority separate.No recall/model benchmark.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

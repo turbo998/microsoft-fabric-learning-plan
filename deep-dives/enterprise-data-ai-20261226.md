@@ -84,6 +84,14 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 作业：partial/缺key、late/replay、DT/MV依赖/AutoMV、semanticcache/currentrole/HOLD；AI不直接ERP/设备动作。
 
+## 11. 商品hybrid：检索、读权与可售
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-product-hybrid-retrieval-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-product-hybrid-retrieval)
+
+比较Search/AI Search/Cortex/BQ/KB与PG/独立stores，明确filter/tenant/source/embedding/stockgate，不能用partition或score认证全应用。
+
+作业：exact/ANN/hybrid同scope、强filter/pack/版本/lookup/cache；sameDimension不同space要重建，currentcommerceauthority独立；无召回/模型bench。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
