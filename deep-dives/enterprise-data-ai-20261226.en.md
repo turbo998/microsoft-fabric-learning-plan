@@ -222,6 +222,12 @@ Bind original/approved intents, metrics/entities/periods/currencies, native/app 
 
 Define purpose/gold, roles/code/rules, outputs, consumers and separate activation. Compare four rooms with Fabric sharing alternatives. Google is indexed only; no privacy/causal/performance coordinates.
 
+## 33. Align query amounts and document explanations by period/currency/version/reader
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-hybrid-answer-evidence-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-hybrid-answer-evidence)
+
+Bind gold query/document RAG evidence to rights/coverage/conflicts/review. Quotes/ranks do not calculate amounts; owner/index caches do not bypass readers. Native quality is unmeasured and trades require separate authority.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

@@ -222,6 +222,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习purpose/gold→roles/code/rules→outputs→consumer→独立activation，比较四cleanroom与Fabric分享替代。Google仅indexed；不造privacy/因果/性能数据。
 
+## 33. Query金额与doc说明必须对齐期间/币种/版本/读权
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-hybrid-answer-evidence-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-hybrid-answer-evidence)
+
+练习Goldquery+DocRAG→双evidence→currentrights/coverage→conflictgate→review，不以quote/rank代canonical金额，不用owner/indexcache补被拒的reader。Nativequality未测，交易authority独立。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
