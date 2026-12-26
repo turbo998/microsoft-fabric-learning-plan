@@ -144,6 +144,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：定义原文/parent/chunk/version/ACL、gold 指标及 cache/store/refs owners。解释 parsing 与 projection、内容/撤权/删除、source/direct/sync 的不同收据与失败门禁。无真实金融资料或删除/模型操作。
 
+## 20. 实时看板不等 finalized cohort
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-lambda-kappa-analytics-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/gaming-lambda-kappa-analytics)
+
+练习：设计 identity/day/late/final、Lambda替换口径或Kappa重放合同；解释 watermark、source duplicates、ACK/commit/log、sink副作用、snapshot与retained events。无实际玩家数据、stream任务或营销动作。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

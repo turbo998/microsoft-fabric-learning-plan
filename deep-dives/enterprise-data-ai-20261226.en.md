@@ -144,6 +144,12 @@ Define trusted tags, usage/price periods, idle/residual categories and SLA scope
 
 Define source/parent/chunk/version/ACL, gold facts and cache/store/reference owners. Explain parsing versus projection, content/revocation/deletion and source/direct/sync receipts. No real financial documents or native deletion/model runs.
 
+## 20. Live dashboards are not finalized cohorts
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-lambda-kappa-analytics-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/gaming-lambda-kappa-analytics)
+
+Define identity/day/late/final, Lambda replacement or Kappa replay. Explain watermarks, source duplicates, ACK/commit/logs, sink effects and snapshots versus event history. No real players, streaming jobs or marketing actions.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
