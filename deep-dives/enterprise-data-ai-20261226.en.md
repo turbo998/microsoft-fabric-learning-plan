@@ -60,6 +60,14 @@ Separate citations/net sales/candidates/payables/settlements. Fields/current rea
 
 Review versions/units/currency/returns/roles/protection/retention. Finance/legal/ERP authority separate,no PHI/clinical/payment actions.
 
+## 8. Product exit: reads, copies, metadata and AI
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-product-exit-sharing-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-data-product-exit-sharing)
+
+Compare shortcut identities, sharing assets, direct/fulfillment, egress and link/target grants. Licenses/tenants/retained copies differ; references do not prove full migration/erasure.
+
+Exercise:monthlydelta2000 but24-month8000 higher.Qualify SQL/metrics/policies/AI/rights/cutover/holds;no exports or bypass.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

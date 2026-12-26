@@ -60,6 +60,14 @@
 
 作业：合同version、pack/unit/currency/return、currentrole/保护/expiry/retention，法务财务人审与ERPauthority独立；无PHI/临床或真实付款。
 
+## 8. 数据产品exit：read/copy/metadata/AI
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-product-exit-sharing-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-data-product-exit-sharing)
+
+对比OneLakeidentity、OpenSharingasset、Snowflakedirect/fulfillment、BQegress与LFlink/targetgrants。许可证/tenant/oldcopy独立，不从引用推全迁或全删。
+
+作业：合成月差2000但24月多8000；metadata/SQL/RLS/AI、currentrights/cutover/hold逐项核，禁止绕保护或实际导出。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
