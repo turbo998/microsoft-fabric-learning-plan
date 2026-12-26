@@ -1,0 +1,23 @@
+# 企业 Data+AI 学习路径 · 2026-12-26
+
+[English](enterprise-data-ai-20261226.en.md) · [Data Lab主包](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226)
+
+学习目标：用客户业务语言解释数据粒度、湖仓层次、当前权限、原生组件选型与完整成本，不用产品headline代生产验收。
+
+## 1. 零售退款：事实、对账与authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-returns-refund-reconciliation-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-returns-refund-reconciliation)
+
+画出OMS/WMS/支付→raw事件/快照→silver键/币种/version→gold对账→当前允许BI/Agent→人审case。解释CT/CDC/offset、Fabric目标权限和AWS Synced为何不是同一个合同。
+
+作业：合成申请140、结算120、差额20；unknown/不完整/未成熟HOLD、partial/负冲正保留。源码只核声明，不认证source/payment或授权退款。
+
+## 学习完成条件
+
+- [ ] 清楚区分业务事件、当前快照和分析指标
+- [ ] 能画数据平面与身份/权限/版本控制平面
+- [ ] 能解释五平台不同native路径和失败边界
+- [ ] 不把GA、Preview、未取到报价和未实测混为成功
+- [ ] 能列出客户PoC门禁和含双跑的完整TCO
+
+只维护学习编排，不复制内部课件或主包实现。AI-assisted public-source synthesis。

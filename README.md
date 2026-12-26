@@ -4,7 +4,13 @@
 > [仓库分类与维护边界](https://github.com/turbo998/ai-research-public/blob/main/docs/governance/repository-portfolio.md) · 本仓库维护学习路径；通用数据平台实验优先在 data-lab 维护。
 <!-- /repository-portfolio-navigation -->
 
-## 企业 Data+AI 本班路径 / Current Enterprise Data+AI (2026-12-25)
+## 企业 Data+AI 本班路径 / Current Enterprise Data+AI (2026-12-26)
+
+[中文学习路径](deep-dives/enterprise-data-ai-20261226.md) · [English learning path](deep-dives/enterprise-data-ai-20261226.en.md)。
+从零售退款grain与当前权限开始，区分业务事件、snapshot、gold对账与实际authority。
+Start with refund grain/current rights; distinguish events, snapshots, gold reconciliation and operational authority.
+
+## 企业 Data+AI 学习归档 / Enterprise Data+AI Archive (2026-12-25)
 
 [中文学习路径](deep-dives/enterprise-data-ai-20261225.md) · [English learning path](deep-dives/enterprise-data-ai-20261225.en.md)。
 从零售会员指标与门店权限开始，区分原生问数、Ontology 预览和在线推荐；主 FAQ/H5/SVG/七卡在 Data Lab。
