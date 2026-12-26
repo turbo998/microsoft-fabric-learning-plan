@@ -216,6 +216,12 @@ Define release/rollback manifests, stages/publication, sources/metrics/roles/con
 
 Bind original/approved intents, metrics/entities/periods/currencies, native/app language, current query/ACL, versioned results and review. Explain English-only/caps and missing prior results. No Chinese-quality scores.
 
+## 32. Rooms are not direct sharing or anonymity certificates
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-partner-cleanroom-boundaries-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-partner-cleanroom-boundaries)
+
+Define purpose/gold, roles/code/rules, outputs, consumers and separate activation. Compare four rooms with Fabric sharing alternatives. Google is indexed only; no privacy/causal/performance coordinates.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
