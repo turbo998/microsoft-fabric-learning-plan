@@ -164,7 +164,7 @@ Define catalogs/versions, schemas/drops, reader-writer/FGA/client and upgrade ma
 
 ## 23. Commercial purposes are not provider badges
 
-[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/healthcare-commercial-data-governance)
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-procurement-controls-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/healthcare-procurement-controls)
 
 Define non-sensitive purposes, fields, institutions, periods, SQL and contract RAG. Explain renewed patient-join review, contracts/features/regions, metadata/derivatives and customer controls. No badge certifies an application; no patient data is processed.
 

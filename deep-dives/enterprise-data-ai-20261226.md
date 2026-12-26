@@ -164,7 +164,7 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 ## 23. Commercial purpose 不等 provider badge
 
-[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/healthcare-commercial-data-governance)
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-procurement-controls-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/healthcare-procurement-controls)
 
 练习：设计 non-sensitive 商业数据的 purpose/字段/机构/期间、gold SQL 与合同 RAG；解释 PHI join重新分类、BAA/profile/edition/feature/region、metadata/log/derived 与客户控制。不得用badge认证应用或处理患者数据。
 
