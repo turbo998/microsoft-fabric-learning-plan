@@ -44,6 +44,14 @@ Separate current-plan authority, SQL/document rights, tools and stored answers. 
 
 Review Search GA/two identities, whole volumes, warnings/omissions, roles and ManagedKB. Missing evidence HOLDs; business actions are independent.
 
+## 6. Experiments: units, semantics and causal review
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-campaign-experiment-metrics-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-campaign-experiment-metrics)
+
+Fix assignment/units/windows/conversions. Rollout, semantic metrics, approximation, partner controls and statistical causality differ.
+
+Exercise:5%/6%,+1point/+20% descriptive-only;unknown/incomplete/immature HOLD,zero baseline relative unknown. No p-values/CI/winner/activation.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

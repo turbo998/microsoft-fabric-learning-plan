@@ -44,6 +44,14 @@
 
 作业：Search2026-10-01列明ACLGA/两个identity、Geniewholevolume、Cortexwarning/omission、BQroles与ManagedKB；缺证据HOLD，业务动作独立。
 
+## 6. 营销实验：unit、语义与因果review
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-campaign-experiment-metrics-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-campaign-experiment-metrics)
+
+统一assignment/eligibleunit/window与conversion，区分endpoint rollout、语义指标、Approx、partner控制和真实统计因果。
+
+作业：合成5%/6%、+1pp/+20% descriptive-only，unknown/不完整/未成熟HOLD、zero baseline相对未知；不报p值/CI/赢家或触达。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
