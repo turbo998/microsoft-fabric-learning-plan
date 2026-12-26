@@ -210,6 +210,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习release/rollbackmanifest、draftpublished/stage、source/metric/roles与consumer，同问题集和roundtrip；解释ALMSPN限制、依赖/pairing/Preview文件差异。未部署不认证quality/rights。
 
+## 31. 翻译不是metric/rights，history不是results
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-multilingual-question-routing-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-multilingual-question-routing)
+
+练习original→approvedintent/metric/entity/period/currency→获准native或app语言→currentquery/ACL→versionedresult→review。解释FabricEnglishonly/chatcaps与Cortexpriorresults限制，未测中文quality不评分。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

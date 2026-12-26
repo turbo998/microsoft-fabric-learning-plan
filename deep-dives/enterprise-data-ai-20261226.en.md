@@ -210,6 +210,12 @@ Draw five paths from business/sources/identity/skills. Explain copy semantics, s
 
 Define release/rollback manifests, stages/publication, sources/metrics/roles/consumers and roundtrip tests. Explain manager-reader limits, dependencies/pairing/Preview. No native deployment means no quality/rights certification.
 
+## 31. Translation is not metrics/rights; history is not results
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-multilingual-question-routing-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-multilingual-question-routing)
+
+Bind original/approved intents, metrics/entities/periods/currencies, native/app language, current query/ACL, versioned results and review. Explain English-only/caps and missing prior results. No Chinese-quality scores.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
