@@ -198,6 +198,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习依赖清单与RPO/RTO目标，解释HA/DR/corruption、data/runtime/currentrights、consumer/metrics与实际receipt。Nativegatedscope、regions/keys/history/roles和全价分别核；未演练不认证SLA。
 
+## 29. 五平台按客户画像进PoC，不按logo评级
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-lakehouse-platform-fit-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/enterprise-lakehouse-platform-fit)
+
+练习从business/source/identity/skills画五data/AI路径，解释zeroETL/zeroCopy、serverless/ops、openformat/fullapp出口和完整TCO。Source/rights/regionhardgates不能由便宜单价抵消；nativebench未执行。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

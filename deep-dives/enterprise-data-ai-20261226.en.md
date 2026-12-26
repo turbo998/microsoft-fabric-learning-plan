@@ -198,6 +198,12 @@ Define metrics/sources/tenants/periods, canonical queries, templates/current ide
 
 Define dependencies and objectives. Separate HA/DR/corruption, data/runtime/rights, consumers/metrics and receipts. Gates/regions/keys/history/roles/full costs need tests; no drill means no SLA certification.
 
+## 29. Platform profiles prioritize PoCs, not logo ratings
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-lakehouse-platform-fit-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/enterprise-lakehouse-platform-fit)
+
+Draw five paths from business/sources/identity/skills. Explain copy semantics, serverless responsibilities, open-format versus full-app exits and complete costs. Prices cannot override source/right/region gates; no native benchmarks ran.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
