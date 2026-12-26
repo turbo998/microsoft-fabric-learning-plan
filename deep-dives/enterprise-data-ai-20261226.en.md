@@ -234,6 +234,12 @@ Bind gold query/document RAG evidence to rights/coverage/conflicts/review. Quote
 
 Bind contracts/sources/queries, full pages/chunks, artifacts/hashes/controls, approval and receipt. Explain caps/truncation/expiry and API/storage readers. Unknown/HOLD is not zero; no native runs or submissions.
 
+## 35. Read-only children do not grant parent action authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-agent-tool-boundaries-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-data-agent-tool-boundaries)
+
+Bind tenant/readers, query evidence, parent review, independent action approval/targets and receipts. Management/query/consumer modes differ; denied/unknown HOLD. No real tools.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

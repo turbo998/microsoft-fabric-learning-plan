@@ -234,6 +234,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习reportcontract→source/query→fullpages/chunks→artifact/hash/controls→approval→receipt，解释chatcap、truncation/expiry、API/resultstorage权限。Unknown/HOLD不0；未native运行或报送。
 
+## 35. Readonly child不代parent actionauthority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-agent-tool-boundaries-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-data-agent-tool-boundaries)
+
+练习trustedtenant→currentreader/query→evidence→parentreview→独立actionapproval/target→receipt。ALM/query与consumer模式不混，拒绝/未知HOLD，无真实tool执行。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
