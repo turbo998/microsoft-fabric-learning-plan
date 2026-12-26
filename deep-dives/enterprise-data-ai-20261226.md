@@ -20,6 +20,14 @@
 
 作业：页选范围/总页数、partial/NULL/缺字段、版本/币种冲突及A2I新客HOLD；不以confidence/引用代客户label准确率或真实理赔。
 
+## 3. 供应商scorecard：规则、分母与authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-supplier-quality-scorecards-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/manufacturing-supplier-quality-scorecards)
+
+比较Fabric NOT ENFORCED、Lakeflow actions、DMF/expectation、Knowledge DataScan与Glue DQDL作用对象；原始检验群体与技术DQ比例不同。
+
+作业：合成75%已决合格/80%完成，pending/unknown、allpending/empty/incomplete HOLD；保留drop/quarantine分母与currentrole，采购/QMS动作独立。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

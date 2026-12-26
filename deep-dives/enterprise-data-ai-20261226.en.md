@@ -20,6 +20,14 @@ Compare actual DI/CU/Databricks/Cortex/DocumentAI/Textract API, page, schema and
 
 Review selected/source page counts, partial/NULL/missing fields, version/currency conflicts and A2I eligibility. Confidence/citations are not customer-label accuracy or claim decisions.
 
+## 3. Supplier scorecards: rules, denominators and authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-supplier-quality-scorecards-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/manufacturing-supplier-quality-scorecards)
+
+Compare NOT ENFORCED, Lakeflow actions, DMFs, Knowledge DataScans and Glue DQDL. Original inspection cohorts differ from technical rules.
+
+Exercise:75% finalized pass/80% complete, pending/unknown/allpending/empty/incomplete HOLD. Keep drop/quarantine denominators/current roles; procurement/QMS actions remain separate.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
