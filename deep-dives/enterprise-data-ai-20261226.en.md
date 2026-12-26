@@ -114,6 +114,12 @@ Exercise:synthetic IDs/errors/missing/HOLD,complete butpublish=false.Schema/cita
 
 Define periods/status/currency/grain and canonical SQL/DAX. Explain IQ bindings/optional graph, imports, trusted/evaluation-only logic, ontology drift, metadata/data roles and required tools. Missing definitions/sources/rights HOLD; no finance actions or Agent runs.
 
+## 15. Qualify capture and gold independently
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-oltp-cdc-platforms-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-oltp-cdc-platforms)
+
+Define keys/tenants/deletes/TTL/schema/initial coverage; compare managed replicas, replayable events and connector/ADF orchestration. Explain log retention, idempotence, DDL/NULL, rights and full quotes. EOS/green is not business-once or current truth; no production CDC runs.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

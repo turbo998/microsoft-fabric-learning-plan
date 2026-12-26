@@ -114,6 +114,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：定义经营保费的期间/状态/币种/粒度及 canonical SQL/DAX，解释 IQ binding/optional Graph、PrepAI 导入、trusted/eval-only、Ontology drift、metadata/data 角色和 required tool 的不同门禁。缺来源/口径/权利就 HOLD，不做金融动作；本研究未跑 Agent。
 
+## 15. 从 capture 到 gold 分别验收
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-oltp-cdc-platforms-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-oltp-cdc-platforms)
+
+练习：固定会员订单的 keys/tenant/delete/TTL/schema/初始覆盖，再比较 managed 当前副本、可重放事件和 SaaS/ADF 编排。解释源日志保留、幂等、DDL/精度NULL、目标权限与完整报价；EOS/connector green 不代表业务一次或当前事实，不跑生产 CDC。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
