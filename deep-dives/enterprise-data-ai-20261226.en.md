@@ -76,6 +76,14 @@ Separate customer/subscription/invoice/payment/features and retain configs/perio
 
 Exercise:110% NRR/80% GRR,expansion60/contraction40,new50 excluded.Per-customer caps,unknown/incomplete HOLD.Native reports and enterprise contracts differ.
 
+## 10. Backlog: fact types and batch/stream refresh
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-order-backlog-snapshots-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/manufacturing-order-backlog-snapshots)
+
+Flows/balances/milestones differ;periodic balances are not cross-date additive. Choose batch/Kappa/Lambda from contracts;source completeness/CDC sequencing and refresh differ.
+
+Review partial/missing keys,late/replay,DT/MV dependencies,caches/roles/HOLD. No AI ERP/equipment actions.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

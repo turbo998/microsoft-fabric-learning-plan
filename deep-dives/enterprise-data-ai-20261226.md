@@ -76,6 +76,14 @@
 
 作业：合成NRR110%/GRR80%、expansion60/contraction40、新50排除；GRR逐membercap，unknown/不完整HOLD，原生报告与企业合同单独核。
 
+## 10. 订单积压：事实类型与批流/刷新
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-order-backlog-snapshots-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/manufacturing-order-backlog-snapshots)
+
+Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/Lambda按合同选择，snapshot完整性/CDCsequence与native刷新不同。
+
+作业：partial/缺key、late/replay、DT/MV依赖/AutoMV、semanticcache/currentrole/HOLD；AI不直接ERP/设备动作。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
