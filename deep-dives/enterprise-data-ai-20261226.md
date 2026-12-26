@@ -132,6 +132,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：设计标签/event/available time、NULL/更正和版本合同，解释 materialization interval、CDF/publish、online refresh/target lag、TTL 与当前 catalog/consent。列出特征/模型/P95/lift 的独立验证，不跑模型或使用真实画像。
 
+## 18. 归因、提醒、配置与对账
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-cost-controls-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-analytics-cost-controls)
+
+练习：设计可信 tenant tags、usage/price 时间、idle/residual 分类及 scope/SLA。解释 smoothing/consumer throttle、usage policy 非 hardcap、monitor遗漏、bytes/slots与RPU差异。不得用缺价格填0或自动停服务；预算算术不是账单验收。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

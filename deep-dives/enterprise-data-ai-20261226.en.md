@@ -132,6 +132,12 @@ Exercise a/b plus b/c as a union, not intersection or duplicate counts; unknown/
 
 Define label/event/availability times, NULL/corrections and versions. Explain intervals, CDF/publish, refresh/target lag, TTL and current catalog/consent. Qualify features/models/P95/lift independently; no profiles or model runs.
 
+## 18. Attribution, awareness, settings and reconciliation
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-cost-controls-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-analytics-cost-controls)
+
+Define trusted tags, usage/price periods, idle/residual categories and SLA scope. Explain smoothing, usage policies, monitor gaps, bytes/slots and RPUs. Unknown quotes are not zero; no automatic suspension. Budget arithmetic is not invoice acceptance.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
