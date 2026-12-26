@@ -36,6 +36,14 @@
 
 作业：counterparty/currency/schema/late/unknown/currentrole、原版修订与受保护archive；AI只读解释，不提交或伪填合规。
 
+## 5. SaaS支持：可信身份、权益与RAG
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-support-entitlement-rag-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-support-entitlement-rag)
+
+分清currentplan authority、SQL/文档读权、nativeAgent/toolscope和保存回答；不能用prompt/docs指定authscope。
+
+作业：Search2026-10-01列明ACLGA/两个identity、Geniewholevolume、Cortexwarning/omission、BQroles与ManagedKB；缺证据HOLD，业务动作独立。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

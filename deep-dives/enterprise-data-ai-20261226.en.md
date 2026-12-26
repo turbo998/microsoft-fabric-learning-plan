@@ -36,6 +36,14 @@ Separate cutoffs, receipt/correction and platform versions; retain approved rele
 
 Review keys/currency/schema/late/unknown/current roles and archives. AI explains read-only, never submits or certifies compliance.
 
+## 5. SaaS support: trusted identity, eligibility and RAG
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-support-entitlement-rag-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-support-entitlement-rag)
+
+Separate current-plan authority, SQL/document rights, tools and stored answers. Prompts/documents cannot grant scope.
+
+Review Search GA/two identities, whole volumes, warnings/omissions, roles and ManagedKB. Missing evidence HOLDs; business actions are independent.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
