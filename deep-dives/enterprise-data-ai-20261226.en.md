@@ -92,6 +92,14 @@ Compare cloud and PG/independent stores with filters/identity/embeddings/current
 
 Review same-scope exact/ANN/hybrid, selective filters/packs/versions/lookups/caches.Rebuild incompatible spaces,current authority separate.No recall/model benchmark.
 
+## 12. Portals: identity, data, licensing and AI
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-franchise-embedded-analytics-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-franchise-embedded-analytics)
+
+Embedding models/data subjects/licenses/AI differ. Trusted servers scope users,not visual filters/frame domains.
+
+Review RLS/tokens/publisher/SP/service/viewers,attributes/editions/meters,expiry/caches/exports.No real URL/tokenminting.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

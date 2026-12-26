@@ -92,6 +92,14 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 作业：exact/ANN/hybrid同scope、强filter/pack/版本/lookup/cache；sameDimension不同space要重建，currentcommerceauthority独立；无召回/模型bench。
 
+## 12. 加盟portal：身份、数据、许可与AI
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-franchise-embedded-analytics-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-franchise-embedded-analytics)
+
+五平台embedding model/data subject/license与AI接口不同，trustedserver核加盟scope，不从visualfilters或frame域认定隔离。
+
+作业：PBI脚注/RLSidentity、publisher/SP、SIS service/viewer、Looker属性/edition与QuickSightmeter、expiry/cache/export负测；不mint真实URL/token。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
