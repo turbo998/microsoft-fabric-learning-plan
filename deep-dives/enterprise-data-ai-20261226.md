@@ -174,6 +174,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：设计PIT/online/NULL/age/version、trustedcase/currentrights与policy/RAG出处；解释EOS/日志、timeout/fallback与legacyavailability。未验证模型/风险/收益，不运行金融动作。
 
+## 25. 维护业务反馈不等设备控制
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-operations-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/manufacturing-maintenance-operations)
+
+练习：设计asset/workorder/context/as_of、模型签名/版本、batch-v-online、capture与closedlabels、planner/CMMS审批。未闭合工单不默认负例、服务green不认证设备安全；不写机械参数或运行设备。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

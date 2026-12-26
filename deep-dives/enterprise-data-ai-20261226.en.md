@@ -174,6 +174,12 @@ Define non-sensitive purposes, fields, institutions, periods, SQL and contract R
 
 Define PIT/latest/NULL/age/versions, trusted cases/current rights and policy evidence. Explain EOS/logs, timeouts/fallback and legacy availability. No models, losses/returns or financial actions were evaluated.
 
+## 25. Maintenance feedback is not equipment control
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-maintenance-operations-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/manufacturing-maintenance-operations)
+
+Define assets/work orders/context/as-of, model signatures/versions, batch/online, capture/closed labels and CMMS approval. Unclosed cases are not negative labels; ready services do not prove safety. No parameters or equipment actions.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
