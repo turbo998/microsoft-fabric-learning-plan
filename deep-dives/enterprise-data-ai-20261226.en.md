@@ -68,6 +68,14 @@ Compare shortcut identities, sharing assets, direct/fulfillment, egress and link
 
 Exercise:monthlydelta2000 but24-month8000 higher.Qualify SQL/metrics/policies/AI/rights/cutover/holds;no exports or bypass.
 
+## 9. Subscription cohorts: normalized MRR and retention
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-subscription-retention-contracts-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-subscription-retention-contracts)
+
+Separate customer/subscription/invoice/payment/features and retain configs/periods/UTC/versions. Ingestion/semantics are not accounting.
+
+Exercise:110% NRR/80% GRR,expansion60/contraction40,new50 excluded.Per-customer caps,unknown/incomplete HOLD.Native reports and enterprise contracts differ.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

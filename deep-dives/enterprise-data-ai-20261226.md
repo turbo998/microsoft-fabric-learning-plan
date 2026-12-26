@@ -68,6 +68,14 @@
 
 作业：合成月差2000但24月多8000；metadata/SQL/RLS/AI、currentrights/cutover/hold逐项核，禁止绕保护或实际导出。
 
+## 9. 订阅群体：normalizedMRR与NRR/GRR
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-subscription-retention-contracts-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-subscription-retention-contracts)
+
+区别customer/subscription/invoice/payment与currentfeatures，保留MRRconfig/period/UTC/sourceversions；采集/semantics不代财务确认。
+
+作业：合成NRR110%/GRR80%、expansion60/contraction40、新50排除；GRR逐membercap，unknown/不完整HOLD，原生报告与企业合同单独核。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
