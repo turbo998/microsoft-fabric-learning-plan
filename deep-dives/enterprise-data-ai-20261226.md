@@ -28,6 +28,14 @@
 
 作业：合成75%已决合格/80%完成，pending/unknown、allpending/empty/incomplete HOLD；保留drop/quarantine分母与currentrole，采购/QMS动作独立。
 
+## 4. 监管数据产品：source/release/receipt
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-regulatory-data-products-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-regulatory-data-products)
+
+解释业务截止/接收更正/platform版本，保存approvedrelease与parent/receipt；history/retention/Synced不认证关账或监管受理。
+
+作业：counterparty/currency/schema/late/unknown/currentrole、原版修订与受保护archive；AI只读解释，不提交或伪填合规。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

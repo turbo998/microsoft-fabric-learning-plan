@@ -28,6 +28,14 @@ Compare NOT ENFORCED, Lakeflow actions, DMFs, Knowledge DataScans and Glue DQDL.
 
 Exercise:75% finalized pass/80% complete, pending/unknown/allpending/empty/incomplete HOLD. Keep drop/quarantine denominators/current roles; procurement/QMS actions remain separate.
 
+## 4. Reporting products: sources, releases and receipts
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-regulatory-data-products-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-regulatory-data-products)
+
+Separate cutoffs, receipt/correction and platform versions; retain approved releases/parents/receipts. History/retention/states do not certify close or acceptance.
+
+Review keys/currency/schema/late/unknown/current roles and archives. AI explains read-only, never submits or certifies compliance.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
