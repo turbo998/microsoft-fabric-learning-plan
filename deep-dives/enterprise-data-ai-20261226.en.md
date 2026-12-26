@@ -12,6 +12,14 @@ Draw OMS/WMS/payment→raw events/snapshots→silver keys/currency/versions→go
 
 Exercise: synthetic140 requested,120 settled,20 difference. Unknown/incomplete/immature HOLD; partial and signed reversals remain. Declaration checks certify neither sources/payments nor refund authority.
 
+## 2. Property intake: documents, fields and core facts
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-property-claims-intake-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/insurance-property-claims-intake)
+
+Compare actual DI/CU/Databricks/Cortex/DocumentAI/Textract API, page, schema and error contracts. Protection/current rights, confidence, completeness and approval differ.
+
+Review selected/source page counts, partial/NULL/missing fields, version/currency conflicts and A2I eligibility. Confidence/citations are not customer-label accuracy or claim decisions.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

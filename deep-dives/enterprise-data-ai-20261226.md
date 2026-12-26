@@ -12,6 +12,14 @@
 
 作业：合成申请140、结算120、差额20；unknown/不完整/未成熟HOLD、partial/负冲正保留。源码只核声明，不认证source/payment或授权退款。
 
+## 2. 财产保险受理：原文、字段与corefacts
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-property-claims-intake-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/insurance-property-claims-intake)
+
+比较DI/CU、Databricks、Cortex、DocumentAI与Textract的实际API、页与schema/error合同；原文保护/currentrights、confidence、完整性与责任批准不同。
+
+作业：页选范围/总页数、partial/NULL/缺字段、版本/币种冲突及A2I新客HOLD；不以confidence/引用代客户label准确率或真实理赔。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
