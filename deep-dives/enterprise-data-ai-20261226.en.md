@@ -180,6 +180,12 @@ Define PIT/latest/NULL/age/versions, trusted cases/current rights and policy evi
 
 Define assets/work orders/context/as-of, model signatures/versions, batch/online, capture/closed labels and CMMS approval. Unclosed cases are not negative labels; ready services do not prove safety. No parameters or equipment actions.
 
+## 26. Declared60 is not full ATP or reservation authority
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/supplychain-stock-evidence-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/supplychain-stock-evidence)
+
+Exercise quantity/age/coverage, HOLD/NULL/signed deficits and false write authority. Explain keys/units/as-of, snapshots/target lag/apply watermarks/Synced and ERP policy. No actual stock/cloud/ERP runs.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

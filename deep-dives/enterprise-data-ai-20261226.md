@@ -180,6 +180,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：设计asset/workorder/context/as_of、模型签名/版本、batch-v-online、capture与closedlabels、planner/CMMS审批。未闭合工单不默认负例、服务green不认证设备安全；不写机械参数或运行设备。
 
+## 26. Declared60不等fullATP/预留权
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/supplychain-stock-evidence-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/supplychain-stock-evidence)
+
+练习合成quantity/age/完整性边界，解释HOLD/NULL/signeddeficit与false写权。比较keys/单位/sourceas_of、snapshot/targetlag/applywatermark/Synced和ERP正式authority。未跑真实库存/云或ERP。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
