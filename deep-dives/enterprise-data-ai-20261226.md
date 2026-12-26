@@ -138,6 +138,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：设计可信 tenant tags、usage/price 时间、idle/residual 分类及 scope/SLA。解释 smoothing/consumer throttle、usage policy 非 hardcap、monitor遗漏、bytes/slots与RPU差异。不得用缺价格填0或自动停服务；预算算术不是账单验收。
 
+## 19. 文档 lifecycle 不等 index green
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-rag-document-lifecycle-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-rag-document-lifecycle)
+
+练习：定义原文/parent/chunk/version/ACL、gold 指标及 cache/store/refs owners。解释 parsing 与 projection、内容/撤权/删除、source/direct/sync 的不同收据与失败门禁。无真实金融资料或删除/模型操作。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

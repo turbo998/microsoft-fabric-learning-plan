@@ -138,6 +138,12 @@ Define label/event/availability times, NULL/corrections and versions. Explain in
 
 Define trusted tags, usage/price periods, idle/residual categories and SLA scope. Explain smoothing, usage policies, monitor gaps, bytes/slots and RPUs. Unknown quotes are not zero; no automatic suspension. Budget arithmetic is not invoice acceptance.
 
+## 19. Document lifecycle is not a green index
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-rag-document-lifecycle-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-rag-document-lifecycle)
+
+Define source/parent/chunk/version/ACL, gold facts and cache/store/reference owners. Explain parsing versus projection, content/revocation/deletion and source/direct/sync receipts. No real financial documents or native deletion/model runs.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
