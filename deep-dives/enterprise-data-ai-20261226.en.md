@@ -192,6 +192,12 @@ Exercise quantity/age/coverage, HOLD/NULL/signed deficits and false write author
 
 Define metrics/sources/tenants/periods, canonical queries, templates/current identities/results. Explain imports/Q&A, trusted/evaluation-only, SQL APIs, roles and modes. Open guards require separate PoCs; no SQL/model runs.
 
+## 28. Green backups are not full SaaS recovery
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-recovery-contract-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-analytics-recovery-contract)
+
+Define dependencies and objectives. Separate HA/DR/corruption, data/runtime/rights, consumers/metrics and receipts. Gates/regions/keys/history/roles/full costs need tests; no drill means no SLA certification.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

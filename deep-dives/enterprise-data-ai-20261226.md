@@ -192,6 +192,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：设计metric/source/tenant/period、canonicalquery、templates/currentidentity/result证据；解释PrepAI/Q&A、Genietrusted/evalonly、CortexSQLAPI、BQroles与Quickmodes。Openguard需独立PoC，未跑SQL/model。
 
+## 28. Backupgreen不是fullSaaS恢复
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-analytics-recovery-contract-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-analytics-recovery-contract)
+
+练习依赖清单与RPO/RTO目标，解释HA/DR/corruption、data/runtime/currentrights、consumer/metrics与实际receipt。Nativegatedscope、regions/keys/history/roles和全价分别核；未演练不认证SLA。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
