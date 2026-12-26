@@ -228,6 +228,12 @@ Define purpose/gold, roles/code/rules, outputs, consumers and separate activatio
 
 Bind gold query/document RAG evidence to rights/coverage/conflicts/review. Quotes/ranks do not calculate amounts; owner/index caches do not bypass readers. Native quality is unmeasured and trades require separate authority.
 
+## 34. Successful chat/query pages are not complete report delivery
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-regulatory-report-delivery-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-regulatory-report-delivery)
+
+Bind contracts/sources/queries, full pages/chunks, artifacts/hashes/controls, approval and receipt. Explain caps/truncation/expiry and API/storage readers. Unknown/HOLD is not zero; no native runs or submissions.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

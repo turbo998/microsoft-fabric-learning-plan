@@ -228,6 +228,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习Goldquery+DocRAG→双evidence→currentrights/coverage→conflictgate→review，不以quote/rank代canonical金额，不用owner/indexcache补被拒的reader。Nativequality未测，交易authority独立。
 
+## 34. Chat与query/page成功不代全量报送
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-regulatory-report-delivery-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/financial-regulatory-report-delivery)
+
+练习reportcontract→source/query→fullpages/chunks→artifact/hash/controls→approval→receipt，解释chatcap、truncation/expiry、API/resultstorage权限。Unknown/HOLD不0；未native运行或报送。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
