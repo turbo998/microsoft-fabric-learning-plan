@@ -150,6 +150,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：设计 identity/day/late/final、Lambda替换口径或Kappa重放合同；解释 watermark、source duplicates、ACK/commit/log、sink副作用、snapshot与retained events。无实际玩家数据、stream任务或营销动作。
 
+## 21. 供应商 scope、share 与 consumer 分开
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-supplier-data-sharing-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/manufacturing-supplier-data-sharing)
+
+练习：定义最小产品/单位/as_of/owner，解释 tenant scope、provider/consumerpolicy、pointer/target、direct/SSAcopy、exports/cache/retention。共享读不代ATP/采购权，报价不全不能排名。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

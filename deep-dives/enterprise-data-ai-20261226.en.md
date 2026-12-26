@@ -150,6 +150,12 @@ Define source/parent/chunk/version/ACL, gold facts and cache/store/reference own
 
 Define identity/day/late/final, Lambda replacement or Kappa replay. Explain watermarks, source duplicates, ACK/commit/logs, sink effects and snapshots versus event history. No real players, streaming jobs or marketing actions.
 
+## 21. Supplier scope, shares and consumers are distinct
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-supplier-data-sharing-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/manufacturing-supplier-data-sharing)
+
+Define a minimized product, units, as-of and owners. Explain tenant scopes, provider/consumer policy, pointers/targets, direct/SSA copies and derivative retention. Read access is not procurement authority; incomplete quotes cannot rank platforms.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
