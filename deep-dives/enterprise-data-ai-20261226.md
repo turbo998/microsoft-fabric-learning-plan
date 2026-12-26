@@ -204,6 +204,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习从business/source/identity/skills画五data/AI路径，解释zeroETL/zeroCopy、serverless/ops、openformat/fullapp出口和完整TCO。Source/rights/regionhardgates不能由便宜单价抵消；nativebench未执行。
 
+## 30. ALM身份不代queryreader
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-agent-release-gates-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-data-agent-release-gates)
+
+练习release/rollbackmanifest、draftpublished/stage、source/metric/roles与consumer，同问题集和roundtrip；解释ALMSPN限制、依赖/pairing/Preview文件差异。未部署不认证quality/rights。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

@@ -204,6 +204,12 @@ Define dependencies and objectives. Separate HA/DR/corruption, data/runtime/righ
 
 Draw five paths from business/sources/identity/skills. Explain copy semantics, serverless responsibilities, open-format versus full-app exits and complete costs. Prices cannot override source/right/region gates; no native benchmarks ran.
 
+## 30. ALM identity is not the querying reader
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-agent-release-gates-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/retail-data-agent-release-gates)
+
+Define release/rollback manifests, stages/publication, sources/metrics/roles/consumers and roundtrip tests. Explain manager-reader limits, dependencies/pairing/Preview. No native deployment means no quality/rights certification.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
