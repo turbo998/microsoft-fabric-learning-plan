@@ -162,6 +162,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习：设计 catalog/currentversion、schema/drop、readerwriter/FGA/client 与升级兼容矩阵；解释 lastsuccess、metadata lag、V3单向升级与完整BI/AI/jobs/DR/许可迁移。未跑表或format升级，不展开存储引擎源码。
 
+## 23. Commercial purpose 不等 provider badge
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/healthcare-commercial-data-governance)
+
+练习：设计 non-sensitive 商业数据的 purpose/字段/机构/期间、gold SQL 与合同 RAG；解释 PHI join重新分类、BAA/profile/edition/feature/region、metadata/log/derived 与客户控制。不得用badge认证应用或处理患者数据。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标

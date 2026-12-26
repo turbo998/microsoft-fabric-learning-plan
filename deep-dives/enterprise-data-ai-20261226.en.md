@@ -162,6 +162,12 @@ Define a minimized product, units, as-of and owners. Explain tenant scopes, prov
 
 Define catalogs/versions, schemas/drops, reader-writer/FGA/client and upgrade matrices. Explain old metadata, lag, one-way V3 and BI/AI/jobs/DR/license migration. No native upgrades or engine-source study.
 
+## 23. Commercial purposes are not provider badges
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/healthcare-commercial-data-governance-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/healthcare-commercial-data-governance)
+
+Define non-sensitive purposes, fields, institutions, periods, SQL and contract RAG. Explain renewed patient-join review, contracts/features/regions, metadata/derivatives and customer controls. No badge certifies an application; no patient data is processed.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics
