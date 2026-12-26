@@ -108,6 +108,12 @@ Global/DataZone,Async,SQL row errors and nativepayloads differ.Job percentages a
 
 Exercise:synthetic IDs/errors/missing/HOLD,complete butpublish=false.Schema/citations/rights/rerun/publication require independentreview,no modelruns.
 
+## 14. Metrics and Agent context have distinct owners
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-semantic-data-agents-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/insurance-semantic-data-agents)
+
+Define periods/status/currency/grain and canonical SQL/DAX. Explain IQ bindings/optional graph, imports, trusted/evaluation-only logic, ontology drift, metadata/data roles and required tools. Missing definitions/sources/rights HOLD; no finance actions or Agent runs.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

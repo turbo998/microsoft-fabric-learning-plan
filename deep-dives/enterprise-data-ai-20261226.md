@@ -108,6 +108,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 作业：合成5IDs/4results/error/missing/HOLD、complete但仍publish=false；schema/citations/currentrights与重跑/发布authority独立，不跑模型。
 
+## 14. 指标与 Agent 上下文各有 owner
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-semantic-data-agents-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/insurance-semantic-data-agents)
+
+练习：定义经营保费的期间/状态/币种/粒度及 canonical SQL/DAX，解释 IQ binding/optional Graph、PrepAI 导入、trusted/eval-only、Ontology drift、metadata/data 角色和 required tool 的不同门禁。缺来源/口径/权利就 HOLD，不做金融动作；本研究未跑 Agent。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
