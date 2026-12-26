@@ -186,6 +186,12 @@ Define assets/work orders/context/as-of, model signatures/versions, batch/online
 
 Exercise quantity/age/coverage, HOLD/NULL/signed deficits and false write authority. Explain keys/units/as-of, snapshots/target lag/apply watermarks/Synced and ERP policy. No actual stock/cloud/ERP runs.
 
+## 27. SQL responses, trusted logic and results differ
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-question-to-sql-contract-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-question-to-sql-contract)
+
+Define metrics/sources/tenants/periods, canonical queries, templates/current identities/results. Explain imports/Q&A, trusted/evaluation-only, SQL APIs, roles and modes. Open guards require separate PoCs; no SQL/model runs.
+
 ## Completion criteria
 
 - [ ] Separate business events, snapshots and metrics

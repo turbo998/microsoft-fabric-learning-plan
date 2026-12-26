@@ -186,6 +186,12 @@ Flow/balance/milestone不能混算，periodic余额跨日不加。Batch/Kappa/La
 
 练习合成quantity/age/完整性边界，解释HOLD/NULL/signeddeficit与false写权。比较keys/单位/sourceas_of、snapshot/targetlag/applywatermark/Synced和ERP正式authority。未跑真实库存/云或ERP。
 
+## 27. SQL response、trusted 与 result 分开
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-question-to-sql-contract-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261226/saas-question-to-sql-contract)
+
+练习：设计metric/source/tenant/period、canonicalquery、templates/currentidentity/result证据；解释PrepAI/Q&A、Genietrusted/evalonly、CortexSQLAPI、BQroles与Quickmodes。Openguard需独立PoC，未跑SQL/model。
+
 ## 学习完成条件
 
 - [ ] 清楚区分业务事件、当前快照和分析指标
