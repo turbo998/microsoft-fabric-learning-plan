@@ -94,6 +94,12 @@ Map subject-system derivatives and separate purpose/retention/serving/cleanup. E
 
 Distinguish placeholders/floors/docs examples/formal regional rates. Reproduce175.2 only for the selected AWS query-compute lines;730 is assumed paid duration, not calendar billing. Entry DPUs/billing minima/public prices do not establish performance or full customer bills.
 
+## 16. Recover data, metadata, current readers and business runtimes separately
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-ai-regional-recovery-readiness-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-data-ai-regional-recovery-readiness)
+
+Map cross-region dependencies, writer/job/CDC fences, native exclusions and source controls. Explain service-trigger objectives versus incident-to-business RTO, and verify current rights/purpose/Agent/index/model/degradation/failback without native fault injection.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

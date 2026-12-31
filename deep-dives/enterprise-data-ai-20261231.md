@@ -94,6 +94,12 @@
 
 解释placeholder、starting floor、文档例子、正式区域费率的区别。复算175.2仅限所列AWS query-compute行，730是假定付费时长；不把entry DPU、billing minimum或公开价当性能/客户总账。
 
+## 16. Data、metadata、current读权与业务runtime分别恢复
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-data-ai-regional-recovery-readiness-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-data-ai-regional-recovery-readiness)
+
+画跨区依赖与writer/job/CDC fencing，标出native覆盖/排除和source控制总数。解释服务发起后目标为何不等事故到完整业务RTO，怎样验证current权限、consent、Agent/index/model、降级与回切；不跑native故障。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
