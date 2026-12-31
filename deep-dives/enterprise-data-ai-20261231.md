@@ -106,6 +106,12 @@
 
 画PG→snapshot/change/batch→bronze/silver/gold→BI/Agent，核JSONB/表数/DDL/HA/source负载、删除/历史与publisher/currentreader。解释为何Mirror All和green不等覆盖全scope，不能用native标签代真实PoC。
 
+## 18. 车队经营分母、半可加快照与批流合同
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/automotive-fleet-operations-batch-stream-denominators-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/automotive-fleet-operations-batch-stream-denominators)
+
+解释60/80=75%与60/100=60%为何是不同命名指标，可运营池80为何不等待租20。画批、Lambda与Kappa的OLTP/raw/silver/gold/reader路径，标provisional、版本、replay、对账和unknown。Watermark/offset/lag不是齐套/SLA；只做非安全关键经营分析，不下发车辆动作。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。

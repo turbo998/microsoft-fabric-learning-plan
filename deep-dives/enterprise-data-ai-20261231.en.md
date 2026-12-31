@@ -106,6 +106,12 @@ Map cross-region dependencies, writer/job/CDC fences, native exclusions and sour
 
 Map PG/snapshot-change-batch/bronze-silver-gold/BI-Agents. Qualify JSONB/tables/DDL/HA/source load, deletes/history and publisher/current-reader identities. Mirror All/green labels are not full scope or actual PoCs.
 
+## 18. Fleet denominators, semi-additive snapshots and batch/stream contracts
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/automotive-fleet-operations-batch-stream-denominators-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/automotive-fleet-operations-batch-stream-denominators)
+
+Explain60/80=75% versus60/100=60%, and operating pool80 versus ready-now20. Map batch/Lambda/Kappa OLTP/raw/silver/gold/reader paths, provisional releases, versions, replay, reconciliation and unknowns. Watermarks/offsets/lag do not establish completeness/SLAs. Business analysis only, no vehicle actions.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
