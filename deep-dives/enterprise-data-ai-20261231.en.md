@@ -28,6 +28,12 @@ Define partner products, units/watermarks, shares/links/targets, derived exports
 
 Trace trusted identity/readers/admission/engines/usage. Qualify categories/domains/projects/workgroups, inflight/lag/headroom and SLAs; tags/alerts/dry-run zeros are not rights or free execution.
 
+## 5. Hard eligibility and similarity are separate layers
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-assortment-filtered-retrieval-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-assortment-filtered-retrieval)
+
+Trace trusted scope/SKUs, hybrid candidates, current prices/stock and cited answers. Explain candidate truncation, shared ANN, derived rights and full operations; scores are not business facts.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

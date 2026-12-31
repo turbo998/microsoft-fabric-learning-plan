@@ -28,6 +28,12 @@
 
 练习identity→currentreader→准入/队列→engine→usage ledger，核native category/domain/project/workgroup范围、在途/延迟meter/headroom和SLA。不要把预算标签、告警、dryrun0当读权或free。
 
+## 5. 产品强过滤与相似度不是同一层
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-assortment-filtered-retrieval-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-assortment-filtered-retrieval)
+
+练习trusted tenant/region/SKU→hybrid候选→current source价格/库存→带出处答案。解释filter截断、shared ANN、derived权限与完整运维成本，不用score代业务事实。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
