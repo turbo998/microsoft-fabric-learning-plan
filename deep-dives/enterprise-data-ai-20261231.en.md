@@ -100,6 +100,12 @@ Distinguish placeholders/floors/docs examples/formal regional rates. Reproduce17
 
 Map cross-region dependencies, writer/job/CDC fences, native exclusions and source controls. Explain service-trigger objectives versus incident-to-business RTO, and verify current rights/purpose/Agent/index/model/degradation/failback without native fault injection.
 
+## 17. GA, CDC and watermarks are different fit contracts
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-postgresql-cdc-route-operating-contract-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/saas-postgresql-cdc-route-operating-contract)
+
+Map PG/snapshot-change-batch/bronze-silver-gold/BI-Agents. Qualify JSONB/tables/DDL/HA/source load, deletes/history and publisher/current-reader identities. Mirror All/green labels are not full scope or actual PoCs.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

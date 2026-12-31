@@ -100,6 +100,12 @@
 
 画跨区依赖与writer/job/CDC fencing，标出native覆盖/排除和source控制总数。解释服务发起后目标为何不等事故到完整业务RTO，怎样验证current权限、consent、Agent/index/model、降级与回切；不跑native故障。
 
+## 17. GA、CDC和watermark不是同一适配合同
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-postgresql-cdc-route-operating-contract-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/saas-postgresql-cdc-route-operating-contract)
+
+画PG→snapshot/change/batch→bronze/silver/gold→BI/Agent，核JSONB/表数/DDL/HA/source负载、删除/历史与publisher/currentreader。解释为何Mirror All和green不等覆盖全scope，不能用native标签代真实PoC。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
