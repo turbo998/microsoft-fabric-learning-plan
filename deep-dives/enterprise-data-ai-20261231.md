@@ -1,0 +1,17 @@
+# 企业 Data+AI 学习练习 · 2026-12-31
+
+[English](enterprise-data-ai-20261231.en.md)
+
+## 1. 订单 current state、刷新与 source 完整性
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-order-current-state-corrections-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-order-current-state-corrections)
+
+画 OLTP→copper→silver current/history→gold→BI/Agent 与控制平面。解释 Fabric hint 不验唯一、快照缺键视删前先验完整性、AUTO 与 ADAPTIVE 差异、apply watermark 与 source SLA 不同。
+
+复现取消 tombstone、迟到旧版本、重复、未知与冲突；本地声明不验证 native 数据或写权限。
+
+## 学习完成条件
+
+- [ ] 用一个客户问题解释平台分界，不写 logo 排名。
+- [ ] 区分文档事实、合成测算、未执行 PoC 与生产批准。
+- [ ] 给出 source/identity/运维/全价门禁。
