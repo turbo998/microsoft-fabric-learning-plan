@@ -82,6 +82,12 @@ Draw bronze/silver/gold→training/online branches→reader/age/signature→mode
 
 Run six declared cases and distinguish net900, false/null eligibility, partial evidence and conflicting bindings. Explain SQL/document/rule/human gates, conversational truncation versus full ledgers, tool coverage versus run success, and ACL awareness versus authentication.
 
+## 14. Opt-out, access limits, deletion and retained history need separate receipts
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-consent-derived-data-lifecycle-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-member-consent-derived-data-lifecycle)
+
+Map subject-system derivatives and separate purpose/retention/serving/cleanup. Explain NULL, old EventTime, NOT_APPLICABLE, partial outcomes, history and restored-data suppression without running real deletions or certifying legal closure.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

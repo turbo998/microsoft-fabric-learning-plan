@@ -82,6 +82,12 @@
 
 运行六个声明情形，区分net=900、资格false/null、partial与binding conflict。说明采购SQL/合同RAG/规则版本/人工批准如何关联，为什么25条chat样本不等完整账本、成功run不等tool全覆盖、ACL awareness不等认证。
 
+## 14. Opt-out、访问限制、删除与历史保留分别出回执
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-member-consent-derived-data-lifecycle-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-member-consent-derived-data-lifecycle)
+
+画subject×system派生图，分清purpose/保留scope、serving与cleanup。解释NULL、旧EventTime、NOT_APPLICABLE、partial、历史与恢复后再抑制；不得跑真实删除或把设计称法律结案。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
