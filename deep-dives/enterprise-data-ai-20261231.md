@@ -52,6 +52,12 @@
 
 复用声明helper比较exact-day7=.25与on-or-after到day8=.5；未成熟/不完整null/HOLD。画journal→event IDs/time→cohort gate→gold，区分ACK、processing与业务去重/重放，未测因果提升。
 
+## 9. Source-owned metric、ontology context与currentreader不同
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-margin-semantic-context-agents-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-margin-semantic-context-agents)
+
+练习净销售/毛利gold与DAX/metric views、modeled/learned/local context、模板匹配、实际consumer/read权。按当前March31目标核旧item迁移，不补造Q&A替代步骤或自动redirect。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。

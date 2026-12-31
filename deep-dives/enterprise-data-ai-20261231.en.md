@@ -52,6 +52,12 @@ Trace source coverage, entries/currencies, gold controls and review. Separate lo
 
 Reuse declared exact-day=.25 versus rolling-through8=.5; immature/incomplete rates stay null/HOLD. Trace journals/IDs/time/cohort gates/gold; separate ACK, processing and business dedup/replay. No causal claims.
 
+## 9. Source-owned metrics, ontology context and readers differ
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-margin-semantic-context-agents-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-margin-semantic-context-agents)
+
+Bind approved margins, DAX/metric views, modeled/learned/local context, templates and actual readers. Use current March31 migration targets; do not invent Q&A replacement steps or automatic redirects.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
