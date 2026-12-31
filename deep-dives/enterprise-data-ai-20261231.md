@@ -10,6 +10,12 @@
 
 复现取消 tombstone、迟到旧版本、重复、未知与冲突；本地声明不验证 native 数据或写权限。
 
+## 2. 批单业务有效与系统获知不能混为最新PDF
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-policy-amendment-effective-answers-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/insurance-policy-amendment-effective-answers)
+
+练习 valid/system/cutoff、结构化与文档双证据、current reader、派生index/cache/retention。区分SCD2、原生双时态、存储快照与source history；不据此认证赔付或法律结论。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。

@@ -10,6 +10,12 @@ Draw OLTP/copper/silver/gold/BI/Agent plus control planes. Explain unenforced hi
 
 Reproduce tombstones, late older versions, duplicates, unknowns and conflicts. Local declarations do not verify native data or writes.
 
+## 2. Amendment validity and recorded belief are not latest PDFs
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/insurance-policy-amendment-effective-answers-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/insurance-policy-amendment-effective-answers)
+
+Define valid/system cutoffs, query/document evidence, current readers, indexes/cache/retention. Separate SCD2, native bitemporal, storage snapshots and source history; no legal or claim certification.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
