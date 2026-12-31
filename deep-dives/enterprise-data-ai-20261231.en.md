@@ -34,6 +34,12 @@ Trace trusted identity/readers/admission/engines/usage. Qualify categories/domai
 
 Trace trusted scope/SKUs, hybrid candidates, current prices/stock and cited answers. Explain candidate truncation, shared ANN, derived rights and full operations; scores are not business facts.
 
+## 6. Operating products do not automatically need patient details
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/hospital-operations-aggregate-data-products-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/hospital-operations-aggregate-data-products)
+
+Trace purpose/classification/minimal gold/readers/release. Separate eligibility, configuration and clinical authority; do not invent anonymity thresholds, zero-fill unknowns or certify law.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

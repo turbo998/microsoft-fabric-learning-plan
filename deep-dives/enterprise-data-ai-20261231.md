@@ -34,6 +34,12 @@
 
 练习trusted tenant/region/SKU→hybrid候选→current source价格/库存→带出处答案。解释filter截断、shared ANN、derived权限与完整运维成本，不用score代业务事实。
 
+## 6. 医院运营产品不自动需要患者明细
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/hospital-operations-aggregate-data-products-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/hospital-operations-aggregate-data-products)
+
+练习purpose/classification→最小gold→currentreader→发布审批，分开服务资格、客户配置与临床authority。未知分类/coverage/HOLD不0，不发明匿名阈值或法律认证。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
