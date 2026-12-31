@@ -118,6 +118,12 @@ Explain60/80=75% versus60/100=60%, and operating pool80 versus ready-now20. Map 
 
 Distinguish96/96 survivor validity,96/100 declared-scope retention and passed/executed rules; unknown is not zero. Map source controls/rejects/cross-flow gates/approval/V1/V2 and separate scanner/readers/approvers. Qualify governance-only retirement and migration gaps without real scans or submissions.
 
+## 20. Commercial products: sharing scope, consumer duties and revocation
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/pharma-channel-analytics-partner-data-sharing-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/pharma-channel-analytics-partner-data-sharing)
+
+Explain why1000-700 does not certify stock300 with unknown opening/returns/transfers/period/coverage. Map minimum gold across publishers/consumers/derivatives; distinguish source restrictions/consumer policies and revoked entries/cleanup receipts across five ecosystems. No patients/prescriptions or actual sharing.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
