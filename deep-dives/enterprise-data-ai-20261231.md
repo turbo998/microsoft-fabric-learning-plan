@@ -22,6 +22,12 @@
 
 练习最小伙伴产品、单位/source水位、share/link/target、derived出口与consumer身份，最终输出异常owner/证据。拒绝把live指针当及时source，把只读数据当采购authority。
 
+## 4. 租户资源准入不授data权限，timeout不等0账单
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-tenant-analytics-admission-economics-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/saas-tenant-analytics-admission-economics)
+
+练习identity→currentreader→准入/队列→engine→usage ledger，核native category/domain/project/workgroup范围、在途/延迟meter/headroom和SLA。不要把预算标签、告警、dryrun0当读权或free。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。

@@ -22,6 +22,12 @@ Define valid/system cutoffs, query/document evidence, current readers, indexes/c
 
 Define partner products, units/watermarks, shares/links/targets, derived exports and readers. Deliver exception owners/evidence; live pointers do not prove timely sources or procurement authority.
 
+## 4. Admission grants no data; timeout does not mean zero bills
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-tenant-analytics-admission-economics-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/saas-tenant-analytics-admission-economics)
+
+Trace trusted identity/readers/admission/engines/usage. Qualify categories/domains/projects/workgroups, inflight/lag/headroom and SLAs; tags/alerts/dry-run zeros are not rights or free execution.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
