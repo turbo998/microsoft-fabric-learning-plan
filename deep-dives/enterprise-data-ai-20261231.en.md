@@ -112,6 +112,12 @@ Map PG/snapshot-change-batch/bronze-silver-gold/BI-Agents. Qualify JSONB/tables/
 
 Explain60/80=75% versus60/100=60%, and operating pool80 versus ready-now20. Map batch/Lambda/Kappa OLTP/raw/silver/gold/reader paths, provisional releases, versions, replay, reconciliation and unknowns. Watermarks/offsets/lag do not establish completeness/SLAs. Business analysis only, no vehicle actions.
 
+## 19. Three quality denominators and an independent filing release gate
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-regulatory-filing-restatement-quality-gates-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/financial-regulatory-filing-restatement-quality-gates)
+
+Distinguish96/96 survivor validity,96/100 declared-scope retention and passed/executed rules; unknown is not zero. Map source controls/rejects/cross-flow gates/approval/V1/V2 and separate scanner/readers/approvers. Qualify governance-only retirement and migration gaps without real scans or submissions.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

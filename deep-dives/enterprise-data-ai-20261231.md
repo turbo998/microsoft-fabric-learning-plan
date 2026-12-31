@@ -112,6 +112,12 @@
 
 解释60/80=75%与60/100=60%为何是不同命名指标，可运营池80为何不等待租20。画批、Lambda与Kappa的OLTP/raw/silver/gold/reader路径，标provisional、版本、replay、对账和unknown。Watermark/offset/lag不是齐套/SLA；只做非安全关键经营分析，不下发车辆动作。
 
+## 19. 监管候选的三个分母与独立release gate
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/financial-regulatory-filing-restatement-quality-gates-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/financial-regulatory-filing-restatement-quality-gates)
+
+区分96/96剩余行有效率、96/100声明范围保留率与规则通过率；unknown不补0。画源控制数/异常明细/跨flow gate/审批/V1与V2，解释scanner/reader/approver不同；核仅治理退役的范围与迁移gap，不跑真实扫描或报送。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
