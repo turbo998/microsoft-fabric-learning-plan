@@ -124,6 +124,12 @@ Distinguish96/96 survivor validity,96/100 declared-scope retention and passed/ex
 
 Explain why1000-700 does not certify stock300 with unknown opening/returns/transfers/period/coverage. Map minimum gold across publishers/consumers/derivatives; distinguish source restrictions/consumer policies and revoked entries/cleanup receipts across five ecosystems. No patients/prescriptions or actual sharing.
 
+## 21. Lakehouse visibility, feature age and payment authority differ
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/payment-risk-analytics-inline-authority-boundaries-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/payment-risk-analytics-inline-authority-boundaries)
+
+Map approved online services and asynchronous journal/medallion/read-only investigations with transaction/decision/feature/model versions and separate clocks. Missing evidence is not no risk; analysis replay is not a debit. Platform labels do not establish financial SLAs. No model scoring or actual payments.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

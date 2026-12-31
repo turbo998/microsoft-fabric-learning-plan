@@ -124,6 +124,12 @@
 
 解释1000-700不证明库存300，列期初/退调/期间/coverage缺项。画最小gold产品跨publisher/consumer与派生的责任，比较五协议生态，区分live入口撤销/历史派生回执和源端限制/consumer政策；不触及患者、处方或真实共享。
 
+## 21. 湖仓可见、feature age与本笔支付authority不同
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/payment-risk-analytics-inline-authority-boundaries-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/payment-risk-analytics-inline-authority-boundaries)
+
+画online权威服务与async journal→medallion→只读调查的双路径，标txn/decision/feature/model版本与四类时钟。解释missing不等无风险、分析replay不发扣款、五平台组件标签不等金融SLO；不训练评分模型或做真实交易。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
