@@ -46,6 +46,12 @@
 
 练习每源coverage→silver分录/币种→gold控制→BI/问数复核；区分本地事务、独立CDC流、coordinated pipeline与boundary stale。不用“实时”代源完整或currentreader。
 
+## 8. Cohort分母、mode、成熟与coverage独立
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-retention-cohort-event-maturity-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/gaming-retention-cohort-event-maturity)
+
+复用声明helper比较exact-day7=.25与on-or-after到day8=.5；未成熟/不完整null/HOLD。画journal→event IDs/time→cohort gate→gold，区分ACK、processing与业务去重/重放，未测因果提升。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。

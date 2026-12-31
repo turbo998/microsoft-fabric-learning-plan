@@ -46,6 +46,12 @@ Trace purpose/classification/minimal gold/readers/release. Separate eligibility,
 
 Trace source coverage, entries/currencies, gold controls and review. Separate local transactions, independent CDC, coordinated refreshes and stale boundaries; realtime labels do not prove coverage or readers.
 
+## 8. Cohort denominators, modes, maturity and coverage differ
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/gaming-retention-cohort-event-maturity-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/gaming-retention-cohort-event-maturity)
+
+Reuse declared exact-day=.25 versus rolling-through8=.5; immature/incomplete rates stay null/HOLD. Trace journals/IDs/time/cohort gates/gold; separate ACK, processing and business dedup/replay. No causal claims.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
