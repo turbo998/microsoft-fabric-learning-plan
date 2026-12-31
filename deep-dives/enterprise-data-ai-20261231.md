@@ -58,6 +58,12 @@
 
 练习净销售/毛利gold与DAX/metric views、modeled/learned/local context、模板匹配、实际consumer/read权。按当前March31目标核旧item迁移，不补造Q&A替代步骤或自动redirect。
 
+## 10. 月费更低不代表短期回本，open不代表整套可搬
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-acquisition-lakehouse-migration-payback-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-acquisition-lakehouse-migration-payback)
+
+练习五平台estate画像与business/reader/SLA hardgate、完整应用退出和双跑回退。复算115000/7000=16.43月；12月新成本331000，未比旧300000回本，24月新547000。均synthetic，非vendor报价。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。

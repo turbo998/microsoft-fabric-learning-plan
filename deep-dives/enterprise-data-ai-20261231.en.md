@@ -58,6 +58,12 @@ Reuse declared exact-day=.25 versus rolling-through8=.5; immature/incomplete rat
 
 Bind approved margins, DAX/metric views, modeled/learned/local context, templates and actual readers. Use current March31 migration targets; do not invent Q&A replacement steps or automatic redirects.
 
+## 10. Lower monthly costs are not quick payback or full portability
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-acquisition-lakehouse-migration-payback-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-acquisition-lakehouse-migration-payback)
+
+Qualify five estate profiles, business/readers/SLAs, full-app exits and overlap/rollback. Synthetic115000/7000=16.43 months;12-month new331000 versus old300000,24-month new547000. Not rates.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
