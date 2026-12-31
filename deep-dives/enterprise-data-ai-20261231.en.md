@@ -40,6 +40,12 @@ Trace trusted scope/SKUs, hybrid candidates, current prices/stock and cited answ
 
 Trace purpose/classification/minimal gold/readers/release. Separate eligibility, configuration and clinical authority; do not invent anonymity thresholds, zero-fill unknowns or certify law.
 
+## 7. Entry controls, watermarks and payment authority differ
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/banking-intraday-liquidity-data-contract-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/banking-intraday-liquidity-data-contract)
+
+Trace source coverage, entries/currencies, gold controls and review. Separate local transactions, independent CDC, coordinated refreshes and stale boundaries; realtime labels do not prove coverage or readers.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

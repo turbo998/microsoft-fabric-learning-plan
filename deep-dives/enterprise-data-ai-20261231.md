@@ -40,6 +40,12 @@
 
 练习purpose/classification→最小gold→currentreader→发布审批，分开服务资格、客户配置与临床authority。未知分类/coverage/HOLD不0，不发明匿名阈值或法律认证。
 
+## 7. 分录控制、水位与支付authority不混
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/banking-intraday-liquidity-data-contract-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/banking-intraday-liquidity-data-contract)
+
+练习每源coverage→silver分录/币种→gold控制→BI/问数复核；区分本地事务、独立CDC流、coordinated pipeline与boundary stale。不用“实时”代源完整或currentreader。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
