@@ -88,6 +88,12 @@ Run six declared cases and distinguish net900, false/null eligibility, partial e
 
 Map subject-system derivatives and separate purpose/retention/serving/cleanup. Explain NULL, old EventTime, NOT_APPLICABLE, partial outcomes, history and restored-data suppression without running real deletions or certifying legal closure.
 
+## 15. Close quote scopes and actual meters before cost crossovers
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-lakehouse-quote-unit-normalization-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/enterprise-lakehouse-quote-unit-normalization)
+
+Distinguish placeholders/floors/docs examples/formal regional rates. Reproduce175.2 only for the selected AWS query-compute lines;730 is assumed paid duration, not calendar billing. Entry DPUs/billing minima/public prices do not establish performance or full customer bills.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

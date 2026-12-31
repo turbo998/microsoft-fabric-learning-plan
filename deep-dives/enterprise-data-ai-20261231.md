@@ -88,6 +88,12 @@
 
 画subject×system派生图，分清purpose/保留scope、serving与cleanup。解释NULL、旧EventTime、NOT_APPLICABLE、partial、历史与恢复后再抑制；不得跑真实删除或把设计称法律结案。
 
+## 15. 先闭合报价scope和actual meter，再谈成本交点
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/enterprise-lakehouse-quote-unit-normalization-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/enterprise-lakehouse-quote-unit-normalization)
+
+解释placeholder、starting floor、文档例子、正式区域费率的区别。复算175.2仅限所列AWS query-compute行，730是假定付费时长；不把entry DPU、billing minimum或公开价当性能/客户总账。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
