@@ -16,6 +16,12 @@
 
 练习 valid/system/cutoff、结构化与文档双证据、current reader、派生index/cache/retention。区分SCD2、原生双时态、存储快照与source history；不据此认证赔付或法律结论。
 
+## 3. 欠交协同中的provider、consumer与action分层
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-backorder-collaboration-controls-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/manufacturing-backorder-collaboration-controls)
+
+练习最小伙伴产品、单位/source水位、share/link/target、derived出口与consumer身份，最终输出异常owner/证据。拒绝把live指针当及时source，把只读数据当采购authority。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。

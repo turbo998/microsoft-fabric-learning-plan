@@ -16,6 +16,12 @@ Reproduce tombstones, late older versions, duplicates, unknowns and conflicts. L
 
 Define valid/system cutoffs, query/document evidence, current readers, indexes/cache/retention. Separate SCD2, native bitemporal, storage snapshots and source history; no legal or claim certification.
 
+## 3. Backorder providers, consumers and actions are separate
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-backorder-collaboration-controls-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/manufacturing-backorder-collaboration-controls)
+
+Define partner products, units/watermarks, shares/links/targets, derived exports and readers. Deliver exception owners/evidence; live pointers do not prove timely sources or procurement authority.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
