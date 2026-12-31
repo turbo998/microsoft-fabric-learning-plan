@@ -229,3 +229,11 @@ microsoft-fabric-learning-plan/
 ## 📄 License
 
 [MIT](./LICENSE) © 2026 turbo998 — 欢迎 fork / 修改 / 用于内部培训
+
+
+<!-- enterprise-data-ai-producer-a695-20261231 -->
+## Independent Data+AI studies / 独立研究补充
+
+[中文](deep-dives/enterprise-data-ai-20261231-producer-a695/README.md) · [English](deep-dives/enterprise-data-ai-20261231-producer-a695/README.en.md)
+
+Public-source architecture studies and synthetic budgets; no native cloud/model benchmark or production approval is implied.
