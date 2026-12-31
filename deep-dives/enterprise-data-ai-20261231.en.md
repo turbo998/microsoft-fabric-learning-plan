@@ -70,6 +70,12 @@ Qualify five estate profiles, business/readers/SLAs, full-app exits and overlap/
 
 Map every consumer and freeze schemas/metrics/APIs/versions/readers/regions/coverage/rollback. Read the actual partial-window acquisition appendix; HTTP/hash metadata, semantic review, native PoCs and customer approval differ. Four timed sources are not every cited reference.
 
+## 12. Feature stores, model endpoints and fresh eligible items differ
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-feature-serving-parity-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-recommendation-feature-serving-parity)
+
+Draw bronze/silver/gold→training/online branches→reader/age/signature→model→current commerce eligibility. Use day8/late-day9/day11 records to distinguish as-known training, event ASOF and storage snapshots. Qualify online lookback/null/fallback/full budgets without claiming model gains.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

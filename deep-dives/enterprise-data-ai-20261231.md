@@ -70,6 +70,12 @@
 
 画consumer消费图，逐边冻结schema/metric/API/版本/reader/region、覆盖和回退。读部分时窗真实采集附录，区分HTTP/hash元数据与人工语义复核、native兼容PoC及客户批准；不能把四个定时来源说成全部引用都持续验证。
 
+## 12. 推荐feature不是模型endpoint，latest不一定符合freshness
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/retail-recommendation-feature-serving-parity-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/retail-recommendation-feature-serving-parity)
+
+画bronze/silver/gold→训练/online发布分支→actual reader/age/signature→模型→current商品资格。用day8/day9晚到/day11三记录解释训练“当时已知”，分清ASOF、storage snapshot与available时间。核online lookback/null/fallback与完整预算，不能声称推荐提升。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
