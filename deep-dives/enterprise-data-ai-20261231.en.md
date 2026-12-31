@@ -64,6 +64,12 @@ Bind approved margins, DAX/metric views, modeled/learned/local context, template
 
 Qualify five estate profiles, business/readers/SLAs, full-app exits and overlap/rollback. Synthetic115000/7000=16.43 months;12-month new331000 versus old300000,24-month new547000. Not rates.
 
+## 11. Documents, readable formats, readers and acceptance differ
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-product-consumer-compatibility-gates-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/saas-data-product-consumer-compatibility-gates)
+
+Map every consumer and freeze schemas/metrics/APIs/versions/readers/regions/coverage/rollback. Read the actual partial-window acquisition appendix; HTTP/hash metadata, semantic review, native PoCs and customer approval differ. Four timed sources are not every cited reference.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.

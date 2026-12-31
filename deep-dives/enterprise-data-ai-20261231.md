@@ -64,6 +64,12 @@
 
 练习五平台estate画像与business/reader/SLA hardgate、完整应用退出和双跑回退。复算115000/7000=16.43月；12月新成本331000，未比旧300000回本，24月新547000。均synthetic，非vendor报价。
 
+## 11. 文档可取、格式可读、current读权与发布验收不同
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/saas-data-product-consumer-compatibility-gates-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/saas-data-product-consumer-compatibility-gates)
+
+画consumer消费图，逐边冻结schema/metric/API/版本/reader/region、覆盖和回退。读部分时窗真实采集附录，区分HTTP/hash元数据与人工语义复核、native兼容PoC及客户批准；不能把四个定时来源说成全部引用都持续验证。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。
