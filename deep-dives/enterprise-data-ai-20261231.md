@@ -76,6 +76,12 @@
 
 画bronze/silver/gold→训练/online发布分支→actual reader/age/signature→模型→current商品资格。用day8/day9晚到/day11三记录解释训练“当时已知”，分清ASOF、storage snapshot与available时间。核online lookback/null/fallback与完整预算，不能声称推荐提升。
 
+## 13. 数量可答不等合同可读，缺条款不能推成“不符合”
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-procurement-contract-evidence-routing-selection-faq.md) · [SVG/H5/七卡](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/manufacturing-procurement-contract-evidence-routing)
+
+运行六个声明情形，区分net=900、资格false/null、partial与binding conflict。说明采购SQL/合同RAG/规则版本/人工批准如何关联，为什么25条chat样本不等完整账本、成功run不等tool全覆盖、ACL awareness不等认证。
+
 ## 学习完成条件
 
 - [ ] 用一个客户问题解释平台分界，不写 logo 排名。

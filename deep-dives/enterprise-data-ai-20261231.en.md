@@ -76,6 +76,12 @@ Map every consumer and freeze schemas/metrics/APIs/versions/readers/regions/cove
 
 Draw bronze/silver/gold→training/online branches→reader/age/signature→model→current commerce eligibility. Use day8/late-day9/day11 records to distinguish as-known training, event ASOF and storage snapshots. Qualify online lookback/null/fallback/full budgets without claiming model gains.
 
+## 13. Answerable quantities are not readable clauses or negative eligibility
+
+[FAQ](https://github.com/turbo998/data-lab/blob/main/docs/manufacturing-procurement-contract-evidence-routing-selection-faq.en.md) · [SVG/H5/cards](https://github.com/turbo998/data-lab/tree/main/docs/enterprise-data-ai-20261231/manufacturing-procurement-contract-evidence-routing)
+
+Run six declared cases and distinguish net900, false/null eligibility, partial evidence and conflicting bindings. Explain SQL/document/rule/human gates, conversational truncation versus full ledgers, tool coverage versus run success, and ACL awareness versus authentication.
+
 ## Completion criteria
 
 - [ ] Explain platform boundaries through a customer problem, not logo rankings.
